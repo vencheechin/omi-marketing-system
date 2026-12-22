@@ -127,6 +127,7 @@ main{min-width:0}
 .ai{color:#7B8060;font-style:italic;font-size:18px;margin-top:8px}
 input[type=file]::file-selector-button{font:700 18px "EB Garamond",serif;border:1.25px solid var(--olive);background:var(--cream);color:var(--navy);border-radius:16px;padding:4px 14px;margin-right:12px;cursor:pointer}
 .fw>h3,.fw+h3{font-size:24px;color:var(--navy)}.fw>h3 .zh,.fw+h3 .zh{display:block}.fw .grid{margin-top:14px}.warncard{border:1.5px solid var(--ochre)}
+.ph.wide{aspect-ratio:16/10}
 .ph{display:block;width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:10px;background:var(--beige)}
 .cap{display:-webkit-box;-webkit-line-clamp:4;-webkit-box-orient:vertical;overflow:hidden;white-space:pre-line}
 .ghostb,.actions .ghostb{font:700 18px "EB Garamond","Noto Serif SC",serif;min-height:44px;padding:0 18px;border-radius:22px;border:1.25px solid var(--olive);background:transparent;color:var(--navy);cursor:pointer}
@@ -197,7 +198,7 @@ select:focus-visible,textarea:focus-visible,input:focus-visible{outline:3px soli
 </div>
 <script>
 {
-const D=__DIGEST__, PK=__PK__;
+const D=__DIGEST__, PK=__PK__, TH=__THUMBS__;
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const k=n=>{n=+n||0;return n>=1e6?(n/1e6).toFixed(1)+'M':n>=1e4?Math.round(n/1e3)+'K':n>=1e3?(n/1e3).toFixed(1)+'K':String(n)};
 const P={tiktok:'TikTok',instagram:'Instagram',facebook:'Facebook',youtube:'YouTube Shorts',xiaohongshu:'Xiaohongshu',douyin:'Douyin',weibo:'Weibo'};
@@ -383,6 +384,7 @@ Return ONLY a JSON array; each item: {"name":"","native":"","place":"city/suburb
  catch(e){m.textContent=e&&e.code==='rate_limited'?'Search limit reached; try again later.':'The search did not finish: '+((e&&e.message)||'unknown error')}
  btn.disabled=false}
 
+function srcPhoto(x){const t=TH[x.source_url];return t&&t.startsWith('data:image/jpeg;base64,')?`<a href="${esc(x.source_url)}"><img class="ph wide" src="${esc(t)}" alt="Photo from ${esc(host(x.source_url))}: ${esc(x.title)}"></a>`:''}
 function pkPhoto(brand){const g=(D.pk.instagram||{})[brand],q=g&&g.posts.find(p=>p.thumb);return q?`<a href="${esc(/^https:\/\//.test(q.url)?q.url:'#')}"><img class="ph" src="${esc(q.thumb)}" alt="Latest Instagram post from ${esc(brand)}"></a>`:''}
 function pkInsta(){const G=D.pk.instagram||{},b=Object.keys(G);if(!b.length)return '';
  return `<h3 style="margin:34px 0 12px;font-size:24px">Latest Instagram posts<span class="zh">最新 Instagram 帖子</span></h3>${b.map(n=>`<div class="note" style="margin:16px 0 8px"><b style="color:var(--navy)">${esc(n)}</b> · @${esc(G[n].username)}${G[n].followers?` · ${k(G[n].followers)} followers`:''}</div><div class="grid">${G[n].posts.map(p=>`<article class="card">${p.thumb?`<a href="${esc(/^https:\/\//.test(p.url)?p.url:'#')}"><img class="ph" src="${esc(p.thumb)}" alt="Instagram post from ${esc(n)}"></a>`:''}<div class="p"><span>${esc((p.time||'').slice(0,10))}</span><span>${k(p.likes)} likes · ${k(p.comments)} comments</span></div><div class="cap">${esc(p.caption||'')}</div></article>`).join('')}</div>`).join('')}`}
@@ -395,8 +397,8 @@ function pkWatch(){
   <div id="tracking"></div>
  </div></header>
  <section class="band"><div class="wrap"><h2 style="font-size:clamp(28px,3.2vw,36px)">Latest launches<span class="zh">最新动态</span></h2><div class="rule"></div>
-  ${D.pk.first_watch?`<div class="fw"><h3>First check of HQ's picks · ${esc(D.pk.first_watch.date)}<span class="zh">首次追踪结果</span></h3><div class="grid">${D.pk.first_watch.items.map(x=>`<article class="card${x.status==='not_found'?' warncard':''}">${pkPhoto(x.brand)}<div class="p"><span>${esc(x.scope)} · ${esc(x.kind)}</span><span>${esc(x.date)}</span></div><h3><a href="${esc(x.source_url)}">${esc(x.brand)}: ${esc(x.title)}</a></h3><div>${esc(x.what)}</div><div class="blk"><b>${x.status==='not_found'?'Action 行动':'Learn 借鉴'}</b>${esc(x.lesson_for_omi)}</div><div class="src">Source: <a href="${esc(x.source_url)}">${esc(host(x.source_url))}</a></div></article>`).join('')}</div></div>${pkInsta()}<h3 style="margin:34px 0 12px">Other benchmark launches from the December research<span class="zh">十二月调研中的其他品牌动态</span></h3>`:''}
-  <div class="grid">${u.map(x=>`<article class="card"><div class="p"><span>${esc(SZ[x.subbrand]||x.subbrand)} · ${esc(x.kind)}</span><span>${esc(x.date)}</span></div><h3><a href="${esc(x.source_url)}">${esc(x.brand)}: ${esc(x.title)}</a></h3><div>${esc(x.what)}</div><div class="blk"><b>Learn</b>${esc(x.lesson_for_omi)}</div><div class="src">Source: <a href="${esc(x.source_url)}">${esc(host(x.source_url))}</a></div></article>`).join('')}</div>
+  ${D.pk.first_watch?`<div class="fw"><h3>First check of HQ's picks · ${esc(D.pk.first_watch.date)}<span class="zh">首次追踪结果</span></h3><div class="grid">${D.pk.first_watch.items.map(x=>`<article class="card${x.status==='not_found'?' warncard':''}">${pkPhoto(x.brand)||srcPhoto(x)}<div class="p"><span>${esc(x.scope)} · ${esc(x.kind)}</span><span>${esc(x.date)}</span></div><h3><a href="${esc(x.source_url)}">${esc(x.brand)}: ${esc(x.title)}</a></h3><div>${esc(x.what)}</div><div class="blk"><b>${x.status==='not_found'?'Action 行动':'Learn 借鉴'}</b>${esc(x.lesson_for_omi)}</div><div class="src">Source: <a href="${esc(x.source_url)}">${esc(host(x.source_url))}</a></div></article>`).join('')}</div></div>${pkInsta()}<h3 style="margin:34px 0 12px">Other benchmark launches from the December research<span class="zh">十二月调研中的其他品牌动态</span></h3>`:''}
+  <div class="grid">${u.map(x=>`<article class="card">${srcPhoto(x)}<div class="p"><span>${esc(SZ[x.subbrand]||x.subbrand)} · ${esc(x.kind)}</span><span>${esc(x.date)}</span></div><h3><a href="${esc(x.source_url)}">${esc(x.brand)}: ${esc(x.title)}</a></h3><div>${esc(x.what)}</div><div class="blk"><b>Learn</b>${esc(x.lesson_for_omi)}</div><div class="src">Source: <a href="${esc(x.source_url)}">${esc(host(x.source_url))}</a></div></article>`).join('')}</div>
  </div></section>`;
  drawTracking();
 }
