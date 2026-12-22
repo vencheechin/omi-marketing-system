@@ -1,0 +1,524 @@
+{
+ "subbrand": "matcha",
+ "label": "Matcha Bar",
+ "label_zh": "抹茶",
+ "notes": "No homegrown Australian matcha chain with real scale found; Australian picks are 1–few store specialists. Only @jenkimatcha seen as a handle.",
+ "top3": [
+  "nana's green tea / THIS IS MATCHA",
+  "Blank Street",
+  "JENKI"
+ ],
+ "brands": [
+  {
+   "name": "nana's green tea / THIS IS MATCHA",
+   "native": "ナナズグリーンティー",
+   "region": "Japan",
+   "place": "Tokyo; Melbourne and Sydney stores",
+   "stores": "90+ worldwide; 15 overseas (Apr 2026); target 200 overseas by 2030",
+   "why": "Closest peer: a Japanese matcha café already in Melbourne and Sydney, full meal menu plus parfaits, now spinning off a small takeout format around one signature drink.",
+   "items": [
+    "Matcha parfaits",
+    "Matcha soft-serve latte",
+    "Black sesame warabimochi parfait"
+   ],
+   "recent": [
+    "25th-anniversary limited Yamamasa Koyamaen matcha (Jul 2026)",
+    "Premium matcha parfait + chilled matcha zenzai (summer 2026)",
+    "THIS IS MATCHA, Kyoto: Matcha Mochi Bubble Latte ¥890 (Dec 2026)",
+    "US flagship in Pasadena (2026)",
+    "About 29 Apr 2026: first Sydney store, Haymarket (about 72 seats; black sesame warabimochi parfait A$18.50)",
+    "10 Apr 2026: second Taiwan store, Taichung"
+   ],
+   "price": "About A$18.50 a parfait",
+   "site": "https://nanasgreentea.com",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/this-is-matcha-kyoto-yodobashi-opening-2026",
+    "https://www.verdictfoodservice.com/news/nanas-green-tea-first-company-run-us-flagship-pasadena/",
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/nanas-green-tea-haymarket-first-look"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Australia",
+    "Melbourne",
+    "Sydney",
+    "USA",
+    "Taiwan"
+   ]
+  },
+  {
+   "name": "Blank Street",
+   "native": "",
+   "region": "World",
+   "place": "New York and London",
+   "stores": "About 106 in US and UK (Aug 2026)",
+   "why": "Matcha as a mass-market, social-first growth engine: small stores, new flavoured matcha every quarter, Gen-Z colours.",
+   "items": [
+    "Vanilla Fudge Matcha",
+    "Cherry Glaze Matcha",
+    "Lemon Loaf Matcha",
+    "Watermelon Matcha Spritz"
+   ],
+   "recent": [
+    "Spring specials: white-chocolate and cherry matcha (2026)",
+    "Raised about US$105M; LA opening (Aug 2026)"
+   ],
+   "price": "Mid",
+   "site": "https://blankstreet.com",
+   "sources": [
+    "https://dailycoffeenews.com/2026/08/25/blank-street-raises-105-million-expands-to-la/",
+    "https://blankstreet.com/menu/matcha"
+   ],
+   "home": "USA",
+   "in": [
+    "USA",
+    "UK"
+   ]
+  },
+  {
+   "name": "JENKI",
+   "native": "",
+   "region": "World",
+   "place": "London",
+   "stores": "8 bars (Oct 2026); target 11 by end 2026",
+   "why": "Matcha-only bar scaling in a coffee city: functional lattes (collagen, turmeric) and coffee-style names like 'Flat Green' convert coffee drinkers; fits Australia.",
+   "items": [
+    "Flat Green",
+    "Rose + Collagen latte",
+    "Ginger + Turmeric latte"
+   ],
+   "recent": [
+    "Liverpool St, 8th site (Oct 2026)",
+    "Seasonal Maple Iced Matcha, Spiced Peach matcha"
+   ],
+   "price": "Premium London",
+   "site": "https://jenki.co.uk",
+   "instagram": "@jenkimatcha",
+   "sources": [
+    "https://www.restaurantonline.co.uk/Article/2026/10/14/matcha-brand-jenki-to-open-eighth-site-in-the-capital/"
+   ],
+   "home": "UK",
+   "in": [
+    "UK"
+   ]
+  },
+  {
+   "name": "MATCHAMON",
+   "native": "",
+   "region": "Japan",
+   "place": "Kyoto",
+   "stores": "4 in Japan in 7 months (Feb–Sep 2026); franchising",
+   "why": "Built global from day one: whisk-to-order kiosk, short menu, low-price snack add-ons, franchise model. Template for a matcha stand.",
+   "items": [
+    "Matcha whisked to order",
+    "Matcha gelato",
+    "Monaka ¥350",
+    "Matcha water"
+   ],
+   "recent": [
+    "Winter Matcha White and Ginger Hojicha Latte (Dec 2026–Mar 2027)",
+    "Shimokitazawa store (Sep 2026)"
+   ],
+   "price": "Low to mid",
+   "site": "https://matchamon.jp",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/matchamon-shimokitazawa-new-store-opening",
+    "https://resemom.jp/release/prtimes/20260228/172926.html"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan"
+   ]
+  },
+  {
+   "name": "Gion Tsujiri",
+   "native": "祇園辻利",
+   "region": "Japan",
+   "place": "Kyoto; Melbourne and 8+ markets",
+   "stores": "Japan + overseas incl. Melbourne",
+   "why": "160-year Uji brand that stays relevant through seasonal drops and collaborations: a collab and seasonal-calendar playbook.",
+   "items": [
+    "Matcha soft serve",
+    "Matcha parfaits"
+   ],
+   "recent": [
+    "Mister Donut x Gion Tsujiri matcha donuts (Mar 2026)",
+    "Matcha-sakura afternoon tea (Apr–May 2026)"
+   ],
+   "price": "Mid",
+   "site": "",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/yokohama-omiya-matcha-sakura-afternoon-tea-gion-tsujiri"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Taiwan",
+    "China",
+    "Singapore",
+    "Malaysia",
+    "Canada",
+    "Hong Kong",
+    "Australia",
+    "Melbourne",
+    "UK",
+    "New Zealand"
+   ]
+  },
+  {
+   "name": "HEYTEA Matcha Lab",
+   "native": "喜茶",
+   "region": "World",
+   "place": "Shenzhen; Matcha Lab New York; 15 stores in Australia",
+   "stores": "15 in Australia (Nov 2026)",
+   "why": "Matcha-only concept from a mass tea chain: an intensity ladder (M60/M100/M150), matcha ice cubes, customers stone-milling. A direct competitor in Australia.",
+   "items": [
+    "Matcha Dirty",
+    "3-intensity whisked matcha",
+    "Matcha ice cubes"
+   ],
+   "recent": [
+    "Matcha Lab NYC (Nov 2026)",
+    "First Australian bake lab+, Chatswood (Nov 2026)",
+    "2025: Qianmu Matcha (千目抹茶) series; Apr 2026 first low-GI sugar in a tea drink"
+   ],
+   "price": "Mid",
+   "site": "",
+   "sources": [
+    "https://www.nrn.com/beverage-trends/heytea-launches-new-matcha-lab-in-new-york-city",
+    "https://m.thepaper.cn/newsDetail_forward_32879414"
+   ],
+   "home": "China",
+   "in": [
+    "China",
+    "USA",
+    "Australia",
+    "Sydney"
+   ]
+  },
+  {
+   "name": "Matcha Cafe Maiko",
+   "native": "抹茶カフェ舞妓",
+   "region": "World",
+   "place": "Honolulu origin; US, Canada, Macau",
+   "stores": "About 25",
+   "why": "Soft serve as the hero, a monthly flavour announced on Instagram, and gold-leaf premium items.",
+   "items": [
+    "Uji matcha soft serve",
+    "Golden Shogun",
+    "Matcha kakigori"
+   ],
+   "recent": [
+    "Monthly soft-serve flavour (dates not confirmed)"
+   ],
+   "price": "Mid",
+   "site": "",
+   "sources": [
+    "https://en.wikipedia.org/wiki/Matcha_Cafe_Maiko"
+   ],
+   "home": "USA",
+   "in": [
+    "USA",
+    "Canada",
+    "Macau"
+   ]
+  },
+  {
+   "name": "Matcha Kobo",
+   "native": "",
+   "region": "Australia",
+   "place": "Melbourne CBD",
+   "stores": "1 confirmed",
+   "why": "Stone-mills tencha in store and whisks every serve: a visible quality ritual for a flagship; fruit and soda matcha suits Australian tastes.",
+   "items": [
+    "Stone-milled matcha latte",
+    "Berry Berry Matcha Latte A$9.50",
+    "Hojicha Lychee Soda A$9"
+   ],
+   "recent": [],
+   "price": "A$9–10 a drink",
+   "site": "",
+   "sources": [
+    "https://whatson.melbourne.vic.gov.au/eat-and-drink/matcha-kobo"
+   ],
+   "home": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ]
+  },
+  {
+   "name": "Maison Koko",
+   "native": "",
+   "region": "Australia",
+   "place": "Brisbane",
+   "stores": "First flagship, West End (Dec 2026)",
+   "why": "Australian premium matcha house combining café and retail: single-cultivar matcha, house fruit purées, Hokkaido-milk soft serve, gift tins.",
+   "items": [
+    "Single-cultivar matcha with fruit purées",
+    "Hokkaido-milk soft serve"
+   ],
+   "recent": [
+    "West End flagship + location-edition retail tins (Dec 2026)"
+   ],
+   "price": "Premium",
+   "site": "",
+   "sources": [
+    "https://theurbanlist.com/brisbane/food-and-drink/maison-koko-west-village/"
+   ],
+   "home": "Australia",
+   "in": [
+    "Australia",
+    "Brisbane"
+   ]
+  },
+  {
+   "name": "Jiushiye Matcha (Matcha Specialty Store)",
+   "native": "九十葉·抹茶专门店",
+   "place": "25 cities nationwide",
+   "stores": "about 68 (Aug 2026 report; a May 2026 report says 71)",
+   "why": "Local brand founded 2023 that scaled fast with a matcha-only store format: 37 openings in one year and about RMB 230M revenue in 2025. A benchmark for how fast a matcha specialist can roll out.",
+   "items": [],
+   "recent": [
+    "2025: opened 37 stores in the year; revenue about RMB 230M"
+   ],
+   "price": "not found",
+   "site": "",
+   "sources": [
+    "https://www.huxiu.com/article/4884998.html",
+    "https://www.huxiu.com/article/4860670.html"
+   ],
+   "region": "China",
+   "home": "China",
+   "in": [
+    "China"
+   ],
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Xiaocongshan",
+   "native": "小丛山",
+   "place": "Shenzhen (Qianhai, Nantou Old Town, K11), Dongguan Songshan Lake",
+   "stores": "about 14 (2026 report)",
+   "why": "Local 'Chinese-style' fresh-ground matcha store. Sells on the origin of its matcha (Tongren, Guizhou), numbers its ice cream by matcha strength, and lets customers taste before ordering. Origin storytelling and tasting are what get it shared on Xiaohongshu.",
+   "items": [
+    "Matcha ice cream graded by concentration (about RMB 35)",
+    "Matcha drinks (about RMB 25)",
+    "Matcha nama chocolate"
+   ],
+   "recent": [],
+   "price": "RMB 25–35",
+   "site": "",
+   "sources": [
+    "https://global.hk01.com/旅游/60326278/",
+    "https://www.huxiu.com/article/4884998.html"
+   ],
+   "region": "China",
+   "home": "China",
+   "in": [
+    "China"
+   ],
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Gozen Kamicha",
+   "native": "御前上茶",
+   "in": [
+    "Taiwan",
+    "China",
+    "USA"
+   ],
+   "place": "Taipei, New Taipei, Taoyuan; also Shanghai (Xingye Taikoo Hui) and Phoenix, USA",
+   "stores": "about 15 in Taiwan (report date unclear) plus Shanghai and US",
+   "why": "Taiwanese matcha chain that has crossed into China and the US. It extends matcha into meals (ochazuke and Kyoto-style noodles), uses heritage-house stores that photograph well, and runs aggressive buy-one-get-one promotions. The closest Taiwan model to OMI's matcha brand.",
+   "items": [
+    "Matcha lemon green (抹香檸檬綠)",
+    "Matcha sundaes",
+    "Ochazuke",
+    "Kyoto-style noodles"
+   ],
+   "recent": [
+    "2026: Taoyuan Qingpu flagship opened with the brand's first meal line",
+    "May–Jun 2026: buy-a-sundae-get-a-drink offer across 7 stores; new store 11 Jun 2026",
+    "2026: first US store (Phoenix); San Francisco Bay Area being planned"
+   ],
+   "price": "about NT$80–200",
+   "site": "",
+   "sources": [
+    "https://supertaste.tvbs.com.tw/food/359866",
+    "https://www.ctee.com.tw/news/20260612700857-431207",
+    "https://m.winshang.com/news734776.html"
+   ],
+   "region": "Taiwan",
+   "home": "Taiwan",
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Ouji",
+   "native": "",
+   "place": "Sydney: Haymarket",
+   "stores": "1 café plus the original weekly market stall",
+   "why": "Grew from a market stall into a café; first-harvest matcha whisked to order until 7pm daily, with playful toppings driving social reach.",
+   "items": [
+    "Pistachio cloud matcha (best seller)",
+    "Coconut cloud",
+    "Biscoff cold foam matcha",
+    "Mango or strawberry jam matcha"
+   ],
+   "recent": [
+    "Permanent Haymarket café, covered by Broadsheet mid-2026"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/ouji-matcha-opens-haymarket",
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/new-cafes-july-2026"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Chubby Cubby",
+   "native": "",
+   "place": "Sydney: George St, Haymarket",
+   "stores": "1",
+   "why": "Ceremonial-grade matcha hand-whisked for every drink, plus premium dessert drinks priced at A$10–15.",
+   "items": [
+    "Matcha Biscoff (A$10.50)",
+    "Matcha Banoffee (A$14.50)",
+    "Coconut hojicha foam (A$9)"
+   ],
+   "recent": [
+    "Reviewed Jan 2026 with the current menu"
+   ],
+   "price": "A$6–15",
+   "site": "",
+   "sources": [
+    "https://www.notquitenigella.com/2026/01/22/chubby-cubby-haymarket/",
+    "https://sitchu.com.au/best-matcha-sydney"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Tokyo Handa Tea Sydney",
+   "native": "東京 半田園",
+   "home": "Japan",
+   "place": "Sydney: 12 Marlborough St, Surry Hills",
+   "stores": "1 in Australia; 2 in Tokyo (tea merchant of 200+ years)",
+   "why": "Heritage tea-merchant model: retail, teaware and paid matcha workshops; a ticketed, education-led matcha experience.",
+   "items": [
+    "Specialty Japanese teas",
+    "Matcha Experience Workshop",
+    "Teaware and ceramics"
+   ],
+   "recent": [
+    "Opened mid-2026 (Broadsheet feature 11 Aug 2026)"
+   ],
+   "price": "not confirmed",
+   "site": "https://tokyohandatea.com.au",
+   "sources": [
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/tokyo-handa-tea-surry-hills-open",
+    "https://experience-suginami.tokyo/2026/06/handaen-tea/"
+   ],
+   "region": "Australia",
+   "in": [
+    "Japan",
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Matcha Mate",
+   "native": "",
+   "place": "Melbourne: 100 Langridge St, Collingwood",
+   "stores": "1 (grew from a CBD pop-up)",
+   "why": "Matcha as plated dessert: koicha-based desserts and drinks hand-whisked to the customer's taste; a pop-up-to-permanent growth path.",
+   "items": [
+    "Signature matcha parfait",
+    "Warabi mochi",
+    "Hand-whisked matcha lattes"
+   ],
+   "recent": [
+    "Featured in Sitchu's 2026 best-matcha guide"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/melbourne/collingwood/cafes/matcha-mate-collingwood",
+    "https://sitchu.com.au/melbourne/cafes/best-matcha-melbourne"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Toyouke Stand",
+   "native": "",
+   "home": "Japan",
+   "place": "Melbourne: Melbourne (address not confirmed)",
+   "stores": "First in Australia; Kyoto origin",
+   "why": "Ritual as marketing: the Uji matcha latte comes with a 'blessing ceremony' by staff in hakama, plus Australia-only flavours.",
+   "items": [
+    "Uji matcha latte",
+    "Strawberry matcha latte (AU exclusive)",
+    "Green tea with passionfruit",
+    "Hojicha and genmaicha milk teas"
+   ],
+   "recent": [
+    "First Australian branch (Broadsheet; date not confirmed)"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/melbourne/food-and-drink/article/toyouke-stand-melbourne"
+   ],
+   "region": "Australia",
+   "in": [
+    "Japan",
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Balibola",
+   "native": "",
+   "home": "Indonesia",
+   "place": "Melbourne: CBD kiosk (address not confirmed)",
+   "stores": "Bali brand; Melbourne kiosk",
+   "why": "A hole-in-the-wall kiosk format from a viral Bali matcha brand; a low-capex, grab-and-go model.",
+   "items": [
+    "Creamy matcha latte"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://whatson.melbourne.vic.gov.au/eat-and-drink/balibola"
+   ],
+   "region": "Australia",
+   "in": [
+    "Indonesia",
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  }
+ ]
+}

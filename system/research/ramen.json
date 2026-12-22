@@ -1,0 +1,547 @@
+{
+ "subbrand": "ramen",
+ "label": "Ramen (working concept)",
+ "label_zh": "拉面",
+ "notes": "No strong mainland China ramen brand with 2026 news found. Store counts conflict for Ippudo, Kyuramen and Ramen Nagi. Most social handles not verified.",
+ "top3": [
+  "Ippudo",
+  "Kyuramen",
+  "Mensho Tokyo / MENSHO X"
+ ],
+ "brands": [
+  {
+   "name": "Ippudo",
+   "native": "一風堂",
+   "region": "Japan",
+   "place": "Fukuoka (Chikaranomoto HD)",
+   "stores": "317 group stores in 16 markets (FY to Mar 2026); about 131 Ippudo overseas",
+   "why": "A year-round calendar of limited items, launched across Japan and overseas at once. The model for a multi-country limited-item pipeline.",
+   "items": [
+    "Shiromaru Motoaji",
+    "Akamaru Shinaji"
+   ],
+   "recent": [
+    "Futo tsukemen summer staple, 135 stores (May 2026)",
+    "Cold Hakata chuka soba ¥980 (Jul 2026)",
+    "Aburasoba ¥1,030 + spicy ¥1,080 (Sep 2026)",
+    "41st-anniversary Meguru Tori Paitan ¥1,400, 96 Japan + 57 overseas stores same day (Oct 2026)",
+    "Pan Dorobō picture-book collab: ramen burger set ¥1,480 (Nov 2026)"
+   ],
+   "price": "About ¥1,000–1,500",
+   "site": "",
+   "sources": [
+    "https://www.walkerplus.com/article/1444537/",
+    "https://www.walkerplus.com/article/1446579/"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan"
+   ]
+  },
+  {
+   "name": "Kyuramen",
+   "native": "",
+   "region": "World",
+   "place": "New York",
+   "stores": "120+ in the US (Aug 2026; figures conflict)",
+   "why": "Ramen with matcha and tea under one roof: Kyuramen x TBaar, the acquired Aokō Matcha gelato brand, and multi-brand sites. A template for linking OMI's ramen, matcha and udon brands.",
+   "items": [
+    "Ramen at Kyuramen x TBaar stores",
+    "Photo-friendly booth seating"
+   ],
+   "recent": [
+    "Acquired Aokō Matcha gelato (May 2026)",
+    "Super Kyuramen izakaya: Virginia and Las Vegas (2026)",
+    "Express + Bao Dumpling + Aokō under one roof, NYC (Oct 2026)"
+   ],
+   "price": "About US$16–22",
+   "site": "",
+   "sources": [
+    "https://www.citybiz.co/article/845964/kyuramen-group-acquires-aoko-matcha-plans-national-expansion/",
+    "https://www.franchising.com/news/20261002_kyuramen_expands_portfolio_with_kyuramen_express_and_new_bao_dumpling_conce.html"
+   ],
+   "home": "USA",
+   "in": [
+    "USA"
+   ]
+  },
+  {
+   "name": "Mensho Tokyo / MENSHO X",
+   "native": "麺処",
+   "region": "Japan",
+   "place": "Tokyo; Sydney, Hawaii, Singapore",
+   "stores": "North Sydney opened May 2026 (3rd in Australia); Hawaii May 2026",
+   "why": "Michelin-recognised creative bowls (tori paitan, duck matcha, lobster bisque) plus a cheaper spin-off brand. A premium + value two-tier model, and a direct competitor in Australia.",
+   "items": [
+    "Tori paitan",
+    "Duck matcha ramen",
+    "Lobster bisque ramen (Sydney, dinner)"
+   ],
+   "recent": [
+    "North Sydney store (May 2026)",
+    "Hawaii store (May 2026)",
+    "MENSHO X value toripaitan from S$17++ (Singapore)"
+   ],
+   "price": "About A$25–30+ in Australia",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/sydney/north-sydney/restaurants/mensho-tokyo-north-sydney",
+    "https://eatbook.sg/mensho-x/"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Australia",
+    "Sydney",
+    "USA",
+    "Singapore"
+   ]
+  },
+  {
+   "name": "Ichiran",
+   "native": "一蘭",
+   "region": "Japan",
+   "place": "Fukuoka",
+   "stores": "92: 84 Japan, 8 overseas (Jan 2026)",
+   "why": "Format as the brand: solo booths, order sheet, one product, and strong retail and souvenir sales.",
+   "items": [
+    "Tonkotsu ramen with customisation sheet",
+    "Kaedama"
+   ],
+   "recent": [
+    "Hiroshima store renewed with booths at every seat (Oct 2026)",
+    "10th-anniversary set with a home 'counter kit' (Nov 2026)"
+   ],
+   "price": "About ¥1,000+",
+   "site": "https://en.ichiran.com",
+   "sources": [
+    "https://en.ichiran.com/company/profile.html",
+    "https://www.haveagood-holiday.com/en/articles/ichiran-hakata-thin-noodles-10th-anniversary-counter-kit"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "USA",
+    "Hong Kong",
+    "Taiwan"
+   ]
+  },
+  {
+   "name": "Ramen Nagi",
+   "native": "ラーメン凪",
+   "region": "Japan",
+   "place": "Tokyo; strongest in the Philippines",
+   "stores": "About 60+ worldwide (2023 figure)",
+   "why": "Colour-coded 'King' range plus a rotating monthly 'Limited King', including collabs with other Tokyo shops: menu storytelling that drives repeat visits.",
+   "items": [
+    "Butao King",
+    "Red King",
+    "Black King",
+    "Green King"
+   ],
+   "recent": [
+    "Cebu stores with Wonder Kakuni King (2026)"
+   ],
+   "price": "About ₱485–595",
+   "site": "",
+   "sources": [
+    "https://suroy.ph/ramen-nagi-ayala-center-cebu/",
+    "https://abs-cbn.com/life/10/02/23/new-eats-ramen-nagi-kicks-off-limited-king-collab"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Philippines"
+   ]
+  },
+  {
+   "name": "Hakata Gensuke",
+   "native": "博多元助",
+   "region": "Australia",
+   "place": "Melbourne (since 2014)",
+   "stores": "About 8+ in VIC, WA, NSW",
+   "why": "Australian-grown tonkotsu chain expanding across states with themed limited series; in 2026 the group added a Japanese curry brand: a multi-brand playbook close to OMI's.",
+   "items": [
+    "Tonkotsu ramen",
+    "Tori ramen"
+   ],
+   "recent": [
+    "Group opened a Japanese curry outlet in Melbourne (Oct 2026)"
+   ],
+   "price": "About A$18–25",
+   "site": "https://gensuke.com.au",
+   "sources": [
+    "https://gensuke.com.au/regentplace/",
+    "https://www.broadsheet.com.au/sydney/restaurants/hakata-gensuke"
+   ],
+   "home": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne",
+    "Sydney",
+    "Perth"
+   ]
+  },
+  {
+   "name": "Ginza Kagari",
+   "native": "銀座 篝",
+   "region": "Australia",
+   "place": "Melbourne (Feb 2026); Adelaide announced",
+   "stores": "1 in Australia + Adelaide coming",
+   "why": "Michelin-recognised single-dish shop at A$30 a bowl: tests how much Australia will pay for premium ramen.",
+   "items": [
+    "Tori paitan (about A$30)"
+   ],
+   "recent": [
+    "Melbourne opening with free egg-rice launch offer (Feb 2026)",
+    "Adelaide Central Market store announced (2026)"
+   ],
+   "price": "About A$30",
+   "site": "",
+   "sources": [
+    "https://secretmelbourne.com/ginza-kagari-melbourne/",
+    "https://www.broadsheet.com.au/adelaide/food-and-drink/article/ginza-kagari-adelaide-central-market-opening-2026"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Australia",
+    "Melbourne",
+    "Adelaide",
+    "Philippines"
+   ]
+  },
+  {
+   "name": "KINTON RAMEN",
+   "native": "",
+   "region": "World",
+   "place": "Toronto",
+   "stores": "Nearly 70 in Canada (Dec 2026)",
+   "why": "Fast franchise rollout with small formats (food-court kiosk, airport), kids menu, value combos and stamp cards.",
+   "items": [
+    "Pork, beef, chicken ramen"
+   ],
+   "recent": [
+    "Burnt Shoyu Ramen LTO (to Jun 2026)",
+    "C$14.99 summer combo + stamp card (Jun–Jul 2026)",
+    "First food-court kiosk, Vancouver (Apr 2026)"
+   ],
+   "price": "About C$15–20",
+   "site": "https://kintonramen.com",
+   "sources": [
+    "https://dailyhive.com/vancouver/kinton-ramen-waterfront-centre-vancouver",
+    "https://www.bnnbloomberg.ca/business/company-news/2026/06/16/restaurant-franchisor-foodtastic-buys-kinton-ramen/"
+   ],
+   "home": "Canada",
+   "in": [
+    "Canada"
+   ]
+  },
+  {
+   "name": "Bone Daddies",
+   "native": "",
+   "region": "World",
+   "place": "London",
+   "stores": "Several in London; Soho store Apr 2026",
+   "why": "Music-led ramen bar with a new ramen every month; rolled a matcha dessert across all sites in 2026.",
+   "items": [
+    "Tantanmen",
+    "Tonkotsu"
+   ],
+   "recent": [
+    "Kinako matcha French toast with matcha soft serve, all sites (spring 2026)",
+    "Old Compton St store (Apr 2026)"
+   ],
+   "price": "About £14–18",
+   "site": "https://bonedaddies.com",
+   "sources": [
+    "https://www.theupcoming.co.uk/2026/03/21/bone-daddies-to-open-new-old-compton-street-ramen-bar-in-soho-and-tribute-dessert/"
+   ],
+   "home": "UK",
+   "in": [
+    "UK"
+   ]
+  },
+  {
+   "name": "Machida Shoten",
+   "native": "町田商店",
+   "in": [
+    "Japan",
+    "China",
+    "Hong Kong",
+    "Australia",
+    "Melbourne"
+   ],
+   "place": "Shanghai (7 stores), Hong Kong; Melbourne CBD (UNO Melbourne, A'Beckett St)",
+   "stores": "7 in Shanghai on the official site (2026); first Australian store Dec 2025",
+   "why": "Japanese iekei ramen priced for value (about RMB 30+ a bowl against RMB 50+ for Ippudo-type peers), rolled out through a franchise system. Parent plans 30–50 new China stores by 2028. Benchmark for value pricing and systemised overseas growth.",
+   "items": [
+    "Iekei tonkotsu-shoyu ramen"
+   ],
+   "recent": [
+    "Jul and Oct 2025: Shanghai stores no. 2 and 3",
+    "Oct 2025: Gift HD target of 100 overseas stores by 2028",
+    "5 Dec 2025: first Australian store opened, UNO Melbourne"
+   ],
+   "price": "about RMB 30–40 a bowl",
+   "site": "https://cn.machidashoten.com",
+   "sources": [
+    "https://cn.machidashoten.com",
+    "https://www.36kr.com/p/3557996315203721",
+    "https://global.machidashoten.com/news/grand-opening-uno-melbourne"
+   ],
+   "region": "China",
+   "home": "Japan",
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Ajisen Ramen (China)",
+   "native": "味千拉面",
+   "place": "National (East China 263, South China 169)",
+   "stores": "617 (Dec 2025)",
+   "why": "Japanese franchise run by a Chinese operator; still the largest Japanese ramen chain in China. Mainly a warning: analysts say its scale came from opening stores while the brand aged and stopped innovating. Revenue was RMB 1.832B in 2025 and it returned to profit.",
+   "items": [
+    "Ajisen pork-bone ramen"
+   ],
+   "recent": [
+    "2025: net +21 stores; revenue +6.68%",
+    "Franchise fee cut for 2025–2026"
+   ],
+   "price": "about RMB 35–50",
+   "site": "",
+   "sources": [
+    "https://m.mp.oeeee.com/a/BAAFRD0000202603301548392.html",
+    "https://m.winshang.com/news735653.html"
+   ],
+   "region": "China",
+   "home": "China",
+   "in": [
+    "China"
+   ],
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Kairikiya",
+   "native": "魁力屋",
+   "in": [
+    "Japan",
+    "Taiwan"
+   ],
+   "place": "Tainan (Shin Kong Mitsukoshi Xiaobeimen)",
+   "stores": "1 at opening; plans 5 in 1–2 years",
+   "why": "Japanese Kyoto chain with over 150 stores. In Taiwan it built a Taiwan-only chicken-paitan shoyu soup, local rice, local pork chashu and noodles from a Tainan maker. A strong case of localising the menu, and of choosing a city outside Taipei.",
+   "items": [
+    "Kyoto back-fat shoyu ramen",
+    "Chicken-paitan shoyu ramen (Taiwan-only)",
+    "Rice sets with local rice"
+   ],
+   "recent": [
+    "29 Aug 2025: first overseas store opened in Tainan"
+   ],
+   "price": "budget (exact not found)",
+   "site": "https://www.kairikiya.co.jp",
+   "sources": [
+    "https://www.bella.tw/articles/travel&foodies/53372/kairikiya-ramen-tainan-skm",
+    "https://news.nissyoku.co.jp/?p=1204790"
+   ],
+   "region": "Taiwan",
+   "home": "Japan",
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Menya Uo & Chuka Soba Mankeiken",
+   "native": "真鯛らーめん 麺魚 / 中華そば 満鶏軒",
+   "in": [
+    "Japan",
+    "Taiwan"
+   ],
+   "place": "Taipei Zhongshan",
+   "stores": "1 shared site (2026)",
+   "why": "Two Tokyo queue shops in one space. Customers pick a brand and take a QR-code queue number, served in rounds of 12. A model for a premium, specialised-soup dual-brand format.",
+   "items": [
+    "Sea-bream ramen (Menya Uo)",
+    "Duck-broth chuka soba (Mankeiken)"
+   ],
+   "recent": [
+    "31 Jan 2026: soft opening in Taipei"
+   ],
+   "price": "not found",
+   "site": "",
+   "sources": [
+    "https://www.bella.tw/articles/travel&foodies/55781/tokyo-japan-ramen",
+    "https://www.bella.tw/articles/travel&foodies/56100/zhongshan-shuanglian-ramen-fish"
+   ],
+   "region": "Taiwan",
+   "home": "Japan",
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Gumshara Ramen",
+   "native": "ぐむしゃら",
+   "place": "Sydney: Cnr Kimber Ln & Little Hay St, Haymarket",
+   "stores": "1",
+   "why": "Single-style intensity: ultra-thick pork tonkotsu with a 'do it if you dare' reputation; about 350 bowls a day from about 40 seats, walk-in only, counter service.",
+   "items": [
+    "Tonkotsu ramen",
+    "Garlic tonkotsu",
+    "Tomato tonkotsu",
+    "Pork spare-rib ramen"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.timeout.com/sydney/restaurants/gumshara",
+    "https://qantas.com/travelinsider/en/explore/australia/new-south-wales/sydney/tonkotsu-ramen-gumshara-sydney.html"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Ramen Zundo",
+   "native": "",
+   "place": "Sydney: World Square, 644 George St; 260 Victoria Ave, Chatswood",
+   "stores": "2 (Sydney)",
+   "why": "Repeatable queues at two sites; shows how to run a CBD and a suburban hub with the same queue culture.",
+   "items": [
+    "Signature ramen bowls (exact names not confirmed)"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.timeout.com/sydney/restaurants/ramen-zundo",
+    "https://www.goodfood.com.au/ramen-zundo-sydney/ramen-zundo-20130402-2h44i"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Towzen",
+   "native": "とうぜん",
+   "home": "Japan",
+   "place": "Sydney: 346–348 Kent St, CBD",
+   "stores": "1 in Australia; Kyoto chain founded 2004",
+   "why": "100% vegan ramen with creamy oat, walnut and soy-milk broths (7 bowls); a template for a plant-based line that doesn't feel second-tier.",
+   "items": [
+    "Sichuan tantanmen (its top seller)",
+    "Truffle ramen",
+    "Lion's mane mushroom karaage"
+   ],
+   "recent": [
+    "Opened about July 2025",
+    "Featured in Broadsheet's July 2026 'new noodle soup' roundup"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/towzen-sydney-ramen-kyoto-open",
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/new-noodle-soup-spots"
+   ],
+   "region": "Australia",
+   "in": [
+    "Japan",
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Tori no Keiji",
+   "native": "鶏の穴",
+   "home": "Japan",
+   "place": "Melbourne: 25 Market Ln, CBD (former Shoya site)",
+   "stores": "First overseas store; about 6 in Japan",
+   "why": "Osaka tori paitan with halal certification and bold flavour variants, including a matcha broth; a playbook for a halal, chicken-led ramen line.",
+   "items": [
+    "Tori paitan (creamy chicken)",
+    "Matcha broth paitan",
+    "Black garlic and spicy red paitan",
+    "Carbonara paitan"
+   ],
+   "recent": [
+    "Opened Oct 2026 (Broadsheet first look 9 Oct 2026)"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/melbourne/food-and-drink/article/tori-no-keiji-osaka-melbourne",
+    "https://www.broadsheet.com.au/melbourne/food-and-drink/article/new-japanese-restaurants-melbourne-2026"
+   ],
+   "region": "Australia",
+   "in": [
+    "Japan",
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Kikanbo",
+   "native": "鬼金棒",
+   "home": "Japan",
+   "place": "Melbourne: 5/260 La Trobe St, CBD",
+   "stores": "First in Australia; 2 in Japan, 3 in Taiwan, 2 in Hong Kong",
+   "why": "Theatre and heat: 'demon-spice' karashibi miso with selectable spice levels, and a taiko drum sounds as each bowl lands. A strong social-media hook.",
+   "items": [
+    "Karashibi miso ramen"
+   ],
+   "recent": [
+    "Closed Oct 2025 in a La Trobe St landlord dispute; reopened 4 Dec 2025 with free bowls for the first 200 diners"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://secretmelbourne.com/kikanbo-ramen-shop-tokyo-melbourne-central/",
+    "https://concreteplayground.com/global/news-2/latrobe-street-restaurants-forced-to-close"
+   ],
+   "region": "Australia",
+   "in": [
+    "Japan",
+    "Australia",
+    "Melbourne",
+    "Taiwan",
+    "Hong Kong"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Mr Ramen and More",
+   "native": "",
+   "place": "Melbourne: 18–20 Little La Trobe St, CBD",
+   "stores": "2 (with Mr Ramen San)",
+   "why": "A local ramen brand extending into chilled noodles, takoyaki, an upstairs izakaya and daytime matcha; a template for a multi-daypart second site.",
+   "items": [
+    "Mentaiko udon 'carbonara' with lobster",
+    "Chilled noodles",
+    "Made-to-order takoyaki",
+    "Ramen (dine-in only)"
+   ],
+   "recent": [
+    "Opened about 8 Dec 2026"
+   ],
+   "price": "not confirmed",
+   "site": "https://mrramensan.com.au",
+   "sources": [
+    "https://www.broadsheet.com.au/melbourne/food-and-drink/article/mr-ramen-more-opens-cbd"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  }
+ ]
+}

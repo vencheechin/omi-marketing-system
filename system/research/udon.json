@@ -1,0 +1,455 @@
+{
+ "subbrand": "udon",
+ "label": "Udoné",
+ "label_zh": "乌冬",
+ "notes": "Australia coverage thin; Marugame Udon may not trade in Australia (unconfirmed). Social handles not verified from official sources.",
+ "top3": [
+  "Marugame Seimen / Marugame Udon",
+  "Udon Shin",
+  "Yamamoto Udon"
+ ],
+ "brands": [
+  {
+   "name": "Marugame Seimen / Marugame Udon",
+   "native": "丸亀製麺",
+   "region": "Japan",
+   "place": "Kobe (Toridoll Holdings)",
+   "stores": "About 887 in Japan (Mar 2026); 347 overseas in 12 markets (Jun 2026)",
+   "why": "Self-service udon benchmark: noodles made in view, tempura bar, a seasonal launch almost every month, and store-only items at new openings abroad.",
+   "items": [
+    "Kamaage udon",
+    "Self-serve tempura bar",
+    "Spicy pork dipping udon"
+   ],
+   "recent": [
+    "Shrimp-cutlet curry udon (Japan, Apr 2026)",
+    "Grated-daikon 'Onioroshi' series (Japan, Jun 2026)",
+    "Sizzling teppan yaki udon (US store, Apr 2026)",
+    "Malatang udon (US store, Aug 2026)",
+    "Grilled duck & leek, oyster egg ankake udon (Japan, Nov 2026)",
+    "Taiwan: over 55 stores; winter 'fresh vegetable & pork udon' and 2026 calendar with 12 free-udon vouchers (Nov 2025)"
+   ],
+   "price": "Value",
+   "site": "https://www.marugameudon.com",
+   "sources": [
+    "https://www.haveagood-holiday.com/en/articles/marugame-seimen-yaki-kamo-negi-oyster-udon-2026",
+    "https://tools.prnewswire.com/en-us/live/20823/release/20260330EN22932",
+    "https://www.1111.com.tw/news/jobns/163336"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "USA",
+    "Canada",
+    "UAE",
+    "Taiwan"
+   ]
+  },
+  {
+   "name": "Udon Shin",
+   "native": "うどん 慎",
+   "region": "World",
+   "place": "Tokyo Yoyogi; Singapore (Nov 2025); Mesa, Arizona (May 2026)",
+   "stores": "3 stores",
+   "why": "Queue-driven premium udon now going abroad. Carbonara udon is the template for one signature item built for social media; shows what destination udon can charge.",
+   "items": [
+    "Carbonara udon (S$24++)",
+    "Premium tempura kake udon (S$34++)",
+    "Kake udon (S$11)"
+   ],
+   "recent": [
+    "Singapore opening (Nov 2025)",
+    "US opening (May 2026)"
+   ],
+   "price": "Premium abroad",
+   "site": "",
+   "sources": [
+    "https://eatbook.sg/udon-shin-singapore/",
+    "https://mouthbysouthwest.com/2026/05/22/famed-noodle-shop-udon-shin-opens-saturday-at-mekong-plaza/"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Singapore",
+    "USA"
+   ]
+  },
+  {
+   "name": "Yamamoto Udon",
+   "native": "",
+   "region": "Australia",
+   "place": "Melbourne CBD (Bourke St) + izakaya at QV",
+   "stores": "1 shop + 1 izakaya (opened 2025)",
+   "why": "Closest Australian peer: handmade noodles in a daily batch of about 70 (scarcity hook), two noodle styles, 18 flavours, and an izakaya spin-off for evening trade.",
+   "items": [
+    "Himokawa udon",
+    "Sanuki udon",
+    "Japanese curry udon",
+    "Tempura kakiage"
+   ],
+   "recent": [
+    "10-bowl daily specials (2025)"
+   ],
+   "price": "From about A$18–19",
+   "site": "https://yamamotoudon.com.au",
+   "sources": [
+    "https://concreteplayground.com/australia/food-drink/now-open-yamamoto-udon-melbourne-cbd",
+    "https://whatson.melbourne.vic.gov.au/eat-and-drink/yamamoto-udon-izakaya"
+   ],
+   "home": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ]
+  },
+  {
+   "name": "Tsurutontan",
+   "native": "つるとんたん",
+   "region": "Japan",
+   "place": "Osaka origin; Tokyo; New York; Honolulu",
+   "stores": "About 12 in Japan + US stores (count unconfirmed)",
+   "why": "Premium, theatrical udon: oversized shallow bowls, a very wide menu with fusion flavours, courses and late-night hours. The model for presentation and higher ticket.",
+   "items": [
+    "Large-bowl udon in many flavours",
+    "Mapo udon",
+    "Sukiyaki and shabu-shabu courses"
+   ],
+   "recent": [
+    "Seasonal limited menus (specific 2025–26 dishes not found; check official site)"
+   ],
+   "price": "Mid to premium",
+   "site": "https://www.tsurutontan.co.jp",
+   "sources": [
+    "https://www.magical-trip.com/media/tsurutontan-shinjuku-discover-tokyos-iconic-udon-spot-with-unique-flavors-elegant-dining/",
+    "https://www.honolulumagazine.com/?p=425316"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "USA"
+   ]
+  },
+  {
+   "name": "Hanamaru Udon",
+   "native": "はなまるうどん",
+   "region": "Japan",
+   "place": "Takamatsu, Kagawa (Yoshinoya Holdings)",
+   "stores": "Nationwide in Japan",
+   "why": "Sanuki value chain with frequent stunt items: 1 kg bowls, 3-day flash items, a meat-focused store, and a craft beer made from leftover udon dough.",
+   "items": [
+    "Kake udon",
+    "Chilled tantan udon",
+    "Soy-milk dandan udon"
+   ],
+   "recent": [
+    "Mentaiko omelette udon, 3-day flash (Jul 2025)",
+    "1 kg 'Baku Tantan' + meat-focused Akasaka store (May 2026)",
+    "SANUKI 870 ALE upcycled beer (Jul 2026)"
+   ],
+   "price": "Value",
+   "site": "https://www.hanamaruudon.com",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/hanamaru-udon-sanuki-870-ale-upcycled-craft-beer",
+    "https://aeo.washinmura.jp/ai/yoshinoya-holdings-com/en/news/2026-05-12-hanamaru-udon-meat-shop-akasaka-hitsotsu"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan"
+   ]
+  },
+  {
+   "name": "Sukesan Udon",
+   "native": "資さんうどん",
+   "region": "Japan",
+   "place": "Kitakyushu (Skylark Group)",
+   "stores": "About 92 (Nov 2025); first overseas store Taipei (Jun 2026)",
+   "why": "Regional comfort-food brand scaling fast into Tokyo with queues: how a local identity and long hours travel.",
+   "items": [
+    "Kitakyushu-style soft udon"
+   ],
+   "recent": [
+    "Taipei opening (Jun 2026)",
+    "18 Jun 2026: first overseas store in Taipei, Taiwan-only squid-ink stir-fried udon, plain udon from NT$100"
+   ],
+   "price": "Value",
+   "site": "",
+   "sources": [
+    "https://www.nippon.com/en/news/yjj2026061700867/",
+    "https://www.nippon.com/en/news/yjj2026061700867/"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan",
+    "Taiwan"
+   ]
+  },
+  {
+   "name": "Yamashita Honki Udon",
+   "native": "山下本気うどん",
+   "region": "Japan",
+   "place": "Tokyo / Kanto",
+   "stores": "About 23 (May 2026)",
+   "why": "Youth- and social-led udon; its 'U Series' turns udon into snacks (potato, hot dog, churros) for food courts.",
+   "items": [
+    "U Series udon snacks"
+   ],
+   "recent": [
+    "U Series rolled to 9 stores (May 2026)"
+   ],
+   "price": "Casual",
+   "site": "",
+   "sources": [
+    "https://haveagood-holiday.com/en/articles/yamashita-honki-udon-u-series-launch"
+   ],
+   "home": "Japan",
+   "in": [
+    "Japan"
+   ]
+  },
+  {
+   "name": "Mappen",
+   "native": "",
+   "region": "Australia",
+   "place": "Sydney (George St; Bondi Junction)",
+   "stores": "About 2",
+   "why": "Established Sydney self-serve udon: a local benchmark for throughput and value pricing.",
+   "items": [
+    "Udon with self-serve tempura"
+   ],
+   "recent": [],
+   "price": "Budget to mid",
+   "site": "",
+   "sources": [
+    "https://www.theurbanlist.com/sydney/directory/mappen"
+   ],
+   "home": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ]
+  },
+  {
+   "name": "Koya",
+   "native": "",
+   "region": "World",
+   "place": "London",
+   "stores": "About 2–3",
+   "why": "Western adaptation done well: hot, cold and dipping modes, British-Japanese fusion like 'English Breakfast' udon, design-led brand.",
+   "items": [
+    "English Breakfast udon",
+    "Hiyashi and dipping udon"
+   ],
+   "recent": [],
+   "price": "Mid",
+   "site": "https://koya.co.uk",
+   "sources": [
+    "https://greatbritishchefs.com/restaurants/koya-soho"
+   ],
+   "home": "UK",
+   "in": [
+    "UK"
+   ]
+  },
+  {
+   "name": "UDON Sanuki Udon",
+   "native": "UDON讚岐烏龍麵",
+   "place": "Taichung, Kaohsiung",
+   "stores": "3 (mid-2026)",
+   "why": "Taiwanese-founded (2012) brand using traditional Sanuki methods. The local-operator benchmark: an authentic craft position at mall scale.",
+   "items": [
+    "Hand-made Sanuki udon"
+   ],
+   "recent": [
+    "About Jun 2026: 3rd store opened at Kaohsiung Yi-Hsiang Fashion Plaza"
+   ],
+   "price": "not found",
+   "site": "",
+   "sources": [
+    "https://www.nownews.com/news/6848103"
+   ],
+   "region": "Taiwan",
+   "home": "Taiwan",
+   "in": [
+    "Taiwan"
+   ],
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Nagata Honjoken",
+   "native": "長田本庄軒",
+   "in": [
+    "Japan",
+    "Taiwan"
+   ],
+   "place": "Taichung and others",
+   "stores": "not found",
+   "why": "Japanese brand under Marugame's group, built on bokkake (beef-tendon) noodles. A useful second format: a stir-fried, rice-bowl style of udon/noodle shop.",
+   "items": [],
+   "recent": [
+    "First Taichung store opened (exact date not confirmed)"
+   ],
+   "price": "not found",
+   "site": "",
+   "sources": [
+    "https://www.1111.com.tw/news/jobns/163992"
+   ],
+   "region": "Taiwan",
+   "home": "Japan",
+   "source_set": "China / Taiwan research, Dec 2026"
+  },
+  {
+   "name": "Poketto (sister of Kurumac)",
+   "native": "ポケット",
+   "place": "Sydney: Old Cadbury factory, Chippendale (Kurumac: 107 Addison Rd, Marrickville)",
+   "stores": "Group of 3: Poketto, Kurumac, Cool Mac (Kirribilli)",
+   "why": "Udon as an all-day café product: East-West bowls next to onigiri sets and matcha, which reach a brunch crowd that noodle shops miss.",
+   "items": [
+    "Mentaiko cream udon with shimeji",
+    "Yuzu chicken udon in dashi",
+    "Onigiri sets",
+    "Cod roe toastie"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/first-look-poketto-chippendale-japanese-cafe",
+    "https://concreteplayground.com/sydney/cafes/kurumac"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Umi Sushi + Udon",
+   "native": "",
+   "place": "Sydney: Shop TR10, Darling Quarter, 1 Harbour St",
+   "stores": "3 in the group",
+   "why": "High-traffic precinct format that pairs a sushi train with udon and outdoor seating; useful for family and tourist foot traffic.",
+   "items": [
+    "Spicy wagyu beef udon",
+    "Chicken nabeyaki udon"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.opentable.com/r/umi-sushi-and-udon-sydney"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Aenza",
+   "native": "",
+   "place": "Sydney: Sydney (suburb not confirmed)",
+   "stores": "1; sibling of Amuro",
+   "why": "New 2026 opening where udon sits on a chef-driven share menu; shows udon at a premium dinner price point.",
+   "items": [
+    "Beef curry udon",
+    "Hapuka poached in bonito butter",
+    "Twice-cooked sweet-and-sour lamb ribs"
+   ],
+   "recent": [
+    "Listed in Broadsheet's 'Six to Try' new Japanese restaurants, Aug 2026"
+   ],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/sydney/food-and-drink/article/best-new-japanese-restaurants-august-2026"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Sydney"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Udon Izakaya Tanukiya",
+   "native": "たぬき屋",
+   "place": "Melbourne: 256 Johnston St, Fitzroy",
+   "stores": "1 (chef Fujio Tamura, also Izakaya by Tamura)",
+   "why": "A ramen chef's pared-back udon: Kagawa-style noodles with tempura fried to order at lunch, then an izakaya at night. A good daypart model.",
+   "items": [
+    "Kagawa udon with bonito broth",
+    "Fried-to-order tempura",
+    "Nekomama",
+    "Ochazuke"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://www.broadsheet.com.au/melbourne/food-and-drink/article/udon-izakaya-tanukiya-fitzroy-japanese-restaurant",
+    "https://www.opentable.ca/r/udon-izakaya-tanukiya-fitzroy"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "Udon Yasan",
+   "native": "うどん屋さん",
+   "place": "Melbourne: 186 Bourke St, CBD",
+   "stores": "1",
+   "why": "Volume and value benchmark: noodles made on site daily, 17 hot and cold options mostly under A$10, very fast service, and about 4,600 aggregated reviews.",
+   "items": [
+    "Hot kake udon",
+    "Cold udon",
+    "Tempura add-ons"
+   ],
+   "recent": [],
+   "price": "mostly under A$10 (older data; check current prices)",
+   "site": "",
+   "sources": [
+    "https://thecitylane.com/udon-yasan-melbourne-cbd/",
+    "https://www.agfg.com.au/restaurant/udon-yasan-81230"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  },
+  {
+   "name": "KURU",
+   "native": "",
+   "place": "Melbourne: Bourke St, CBD",
+   "stores": "1",
+   "why": "Kamaage udon served in kombu water with a savoury dipping broth; a purist signature dish worth studying.",
+   "items": [
+    "Kamaage udon"
+   ],
+   "recent": [],
+   "price": "not confirmed",
+   "site": "",
+   "sources": [
+    "https://sitchu.com.au/melbourne/eat-drink/best-japanese-restaurants-melbourne/"
+   ],
+   "home": "Australia",
+   "region": "Australia",
+   "in": [
+    "Australia",
+    "Melbourne"
+   ],
+   "source_set": "Sydney / Melbourne research, Dec 2026"
+  }
+ ]
+}

@@ -1,0 +1,2107 @@
+{
+ "week": "2026-W52",
+ "stats": {
+  "scanned": 16,
+  "analysed": 16,
+  "platforms": [
+   "instagram",
+   "tiktok",
+   "xiaohongshu",
+   "youtube"
+  ]
+ },
+ "pk": {
+  "updates": [
+   {
+    "brand": "Ippudo",
+    "subbrand": "ramen",
+    "kind": "new dish",
+    "title": "41st-anniversary Meguru Tori Paitan, ¥1,400",
+    "date": "Oct 2026",
+    "what": "One anniversary bowl launched the same day in 96 stores in Japan and 57 overseas.",
+    "lesson_for_omi": "Plan one hero LTO per quarter and launch it in every OMI ramen outlet on the same day, with one shared content kit.",
+    "source_url": "https://www.walkerplus.com/article/1446579/",
+    "scope_key": "~"
+   },
+   {
+    "brand": "Ippudo",
+    "subbrand": "ramen",
+    "kind": "collab",
+    "title": "Pan Dorobō picture-book collab: ramen burger set ¥1,480",
+    "date": "1–23 Nov 2026",
+    "what": "Three-week collaboration with a children's picture-book character, a ramen burger plus tonkotsu ramen set, in all Japan stores.",
+    "lesson_for_omi": "Test a family-weekend collab with a local children's character or illustrator; a short 3-week window keeps it urgent.",
+    "source_url": "https://www.walkerplus.com/article/1444537/",
+    "scope_key": "~"
+   },
+   {
+    "brand": "Marugame Seimen",
+    "subbrand": "udon",
+    "kind": "limited edition",
+    "title": "Winter grilled duck & leek and oyster egg ankake udon",
+    "date": "From 25 Nov 2026",
+    "what": "Winter-limited udon range in Japan built on duck and oyster.",
+    "lesson_for_omi": "A winter udon line for June–August in Australia: duck or oyster ankake works as a premium-but-familiar LTO.",
+    "source_url": "https://www.haveagood-holiday.com/en/articles/marugame-seimen-yaki-kamo-negi-oyster-udon-2026",
+    "scope_key": "~"
+   },
+   {
+    "brand": "Udon Shin",
+    "subbrand": "udon",
+    "kind": "store opening",
+    "title": "First US store, Mesa, Arizona",
+    "date": "May 2026",
+    "what": "The Tokyo queue shop known for carbonara udon opened its third store after Singapore.",
+    "lesson_for_omi": "One social-first signature bowl (like carbonara udon) can carry a premium price abroad; pick and film OMI's equivalent.",
+    "source_url": "https://mouthbysouthwest.com/2026/05/22/famed-noodle-shop-udon-shin-opens-saturday-at-mekong-plaza/",
+    "scope_key": "~"
+   },
+   {
+    "brand": "nana's green tea",
+    "subbrand": "matcha",
+    "kind": "store format",
+    "title": "THIS IS MATCHA takeout format, Matcha Mochi Bubble Latte ¥890",
+    "date": "9 Dec 2026",
+    "what": "New small takeout sub-brand in Kyoto built around one signature mochi-bubble matcha drink.",
+    "lesson_for_omi": "Test a grab-and-go matcha kiosk with one hero drink before building a full café.",
+    "source_url": "https://haveagood-holiday.com/en/articles/this-is-matcha-kyoto-yodobashi-opening-2026",
+    "scope_key": "~"
+   },
+   {
+    "brand": "JENKI",
+    "subbrand": "matcha",
+    "kind": "store opening",
+    "title": "8th London bar, Liverpool Street",
+    "date": "Oct 2026",
+    "what": "Matcha-only bar brand doubling its London estate, with functional lattes and coffee-style names like Flat Green.",
+    "lesson_for_omi": "Rename one matcha drink in coffee language ('Flat Green') for Australian coffee drinkers and test it against the current name.",
+    "source_url": "https://www.restaurantonline.co.uk/Article/2026/10/14/matcha-brand-jenki-to-open-eighth-site-in-the-capital/",
+    "scope_key": "~"
+   }
+  ],
+  "candidates": [],
+  "first_watch": {
+   "date": "22 Dec 2026",
+   "items": [
+    {
+     "brand": "Yamamoto Udon",
+     "scope": "Melbourne",
+     "status": "update",
+     "kind": "new format",
+     "title": "Second venue: Yamamoto Udon Izakaya, Level 2 QV Square",
+     "date": "menu listed 1 Nov 2026",
+     "what": "An evening izakaya from the same team. Udon is made at the Bourke St shop and delivered to QV daily, served with grilled plates, Japanese beer, sake and chuhai.",
+     "lesson_for_omi": "Udoné could test a night-time format fed by the same noodle production, like a Central Kitchen model: one noodle base, two dayparts.",
+     "source_url": "https://www.theurbanlist.com/melbourne/directory/yamamoto-udon-izakaya"
+    },
+    {
+     "brand": "Yamamoto Udon",
+     "scope": "Melbourne",
+     "status": "update",
+     "kind": "new dish",
+     "title": "Beef Sukiyaki Style Udon (Sanuki), A$29.50 on Uber Eats",
+     "date": "current listing",
+     "what": "Flagged as new on the Bourke St delivery menu. Delivery prices can be higher than in store.",
+     "lesson_for_omi": "A Melbourne hero udon can sit near A$30. Check where Udoné's top bowl sits on the same price ladder.",
+     "source_url": "https://www.ubereats.com/au/store/yamamoto-udon/sks7uH0PSxSh3P3INb5_3Q"
+    },
+    {
+     "brand": "Yamamoto Udon",
+     "scope": "Melbourne",
+     "status": "update",
+     "kind": "menu idea",
+     "title": "Choose your noodle: ribbon himokawa or bouncy sanuki",
+     "date": "2025 review",
+     "what": "18 udon bowls with a choice of two noodle styles, from about A$19.",
+     "lesson_for_omi": "A noodle choice turns craft into something guests can see. Good material for a Behind Every Bowl post (P4 Craft), if Udoné's own noodles allow it.",
+     "source_url": "https://www.timeout.com/melbourne/restaurants/yamamoto-udon"
+    },
+    {
+     "brand": "Udon Yasan",
+     "scope": "Melbourne",
+     "status": "quiet",
+     "kind": "no news",
+     "title": "No new launches found online",
+     "date": "checked 22 Dec 2026",
+     "what": "Listings are mostly old and disagree on opening hours. It is still a tray-line, self-service udon bar at 186 Bourke St (sukiyaki beef, tempura), rated 4.3 from about 2,460 reviews on Restaurant Guru.",
+     "lesson_for_omi": "Online sources are not enough here. A store visit to log current prices, best sellers and queue times will tell us more.",
+     "source_url": "https://whatson.melbourne.vic.gov.au/eat-and-drink/udon-yasan"
+    },
+    {
+     "brand": "KURU",
+     "scope": "Melbourne",
+     "status": "not_found",
+     "kind": "check name",
+     "title": "Could not confirm this venue exists",
+     "date": "checked 22 Dec 2026",
+     "what": "Searches found no udon shop called KURU in Melbourne. It came from one guide in the December research, so the name may be wrong or the shop may have closed. The nearest match on Bourke St is Udon Izakaya Maedaya (168 Bourke St).",
+     "lesson_for_omi": "HQ: confirm the name or replace this pick.",
+     "source_url": "https://www.tripadvisor.com/Restaurant_Review-g255100-d15139902-Reviews-Udon_Izakaya_Maedaya-Melbourne_Victoria.html"
+    }
+   ]
+  }
+ },
+ "social": {
+  "connected": false
+ },
+ "regions": [
+  {
+   "key": "australia",
+   "label": "Australia",
+   "label_zh": "澳大利亚",
+   "brief": {
+    "headline": "Value and ritual win in Australia: budget challenges and made-in-front-of-you drinks travel furthest this week",
+    "themes": [
+     "Budget-challenge formats ('$50 at…') pull large comment threads in Sydney",
+     "Made-in-front-of-you rituals (whisked matcha, torched salmon) earn saves in Melbourne",
+     "Japanese desserts in novel shapes (taiyaki soft serve) spread in Brisbane"
+    ],
+    "actions": [
+     "Film '$50 at OMI' at one Sydney outlet with a local micro-creator",
+     "Shoot the matcha whisk as a counter ritual for Reels and TikTok",
+     "Test taiyaki soft serve as a summer add-on at one matcha outlet",
+     "Post a Xiaohongshu guide to building an OMI bowl, in Chinese, for Melbourne and Sydney"
+    ],
+    "watchlist": [
+     "Korean-glazed burgers: strong engagement, but outside OMI's category"
+    ]
+   },
+   "rising": [
+    {
+     "keyword": "sydneyfood",
+     "bucket": "japanese",
+     "engagement": 191500,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "melbournefood",
+     "bucket": "japanese",
+     "engagement": 124900,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "foodtokaustralia",
+     "bucket": "other",
+     "engagement": 116100,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "brisbanefood",
+     "bucket": "japanese",
+     "engagement": 83700,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "墨尔本美食",
+     "bucket": "other",
+     "engagement": 75900,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "melbournecafe",
+     "bucket": "japanese",
+     "engagement": 69540,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "墨尔本日料",
+     "bucket": "japanese",
+     "engagement": 39040,
+     "posts": 1,
+     "growth_pct": null
+    }
+   ],
+   "sections": [
+    {
+     "bucket": "Japanese food",
+     "lens": "Product inspiration",
+     "zh": "日本料理 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "xiaohongshu",
+       "post_id": "m3",
+       "url": "https://www.xiaohongshu.com/search_result?keyword=墨尔本日料",
+       "bucket": "japanese",
+       "keyword": "墨尔本日料",
+       "caption": "墨尔本CBD 新开的炙烤三文鱼丼 | 一人食也很满足",
+       "creator": "墨村吃货小宁",
+       "followers": 5300,
+       "published_at": "2026-12-19T14:09:09.905485+00:00",
+       "likes": 9200,
+       "comments": 640,
+       "shares": 880,
+       "saves": 6100,
+       "views": 0,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 39040,
+       "score": 53.3,
+       "signals": {
+        "velocity": 0.0,
+        "velocity_raw": 650.67,
+        "outlier": 1.0,
+        "outlier_raw": 73.66,
+        "engagement_rate": 0.333,
+        "engagement_rate_raw": 7.37,
+        "intent": 0.667,
+        "intent_raw": 0.72
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - donburi",
+        "lens": "product",
+        "summary": "Torched salmon don with an onsen egg, shot overhead with a blowtorch moment",
+        "product": {
+         "worth_developing": true,
+         "idea": "Aburi (torched) salmon don with onsen egg",
+         "why_people_react": "Saves are two thirds of likes: people bookmark it for a solo meal",
+         "omi_adaptation": "Aburi salmon don as a weekday solo-diner set at A$19–22, torch finish at the pass",
+         "angle": "new product",
+         "fit": 5,
+         "effort": "medium",
+         "omi_brand": "OMI 380"
+        },
+        "content": {
+         "hook": "Blowtorch flame on salmon",
+         "format": "Torch reveal",
+         "why_it_works": "Fire + sizzle stops the scroll",
+         "remake_for_omi": [
+          "Raw salmon on rice",
+          "Torch close-up",
+          "Onsen egg drop",
+          "Chopsticks lift"
+         ],
+         "caption_and_audio": "Chinese title with 墨尔本 + dish name",
+         "best_platforms": "Xiaohongshu, Instagram",
+         "fit": 4,
+         "trust_code": "P1",
+         "series": "Behind Every Bowl",
+         "believe": "Each bowl is finished fresh in front of me",
+         "evidence_needed": "The actual torch step at our pass and who does it"
+        },
+        "copy_risk": "Use our own dish photos"
+       }
+      },
+      {
+       "platform": "instagram",
+       "post_id": "m1",
+       "url": "https://www.instagram.com/explore/tags/melbournecafe/",
+       "bucket": "japanese",
+       "keyword": "melbournecafe",
+       "caption": "Stone-milled matcha, whisked to order. Worth the queue?",
+       "creator": "cbd.sips",
+       "followers": 7400,
+       "published_at": "2026-12-20T10:09:09.905485+00:00",
+       "likes": 21000,
+       "comments": 980,
+       "shares": 1600,
+       "saves": 9800,
+       "views": 310000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 69540,
+       "score": 48.3,
+       "signals": {
+        "velocity": 0.667,
+        "velocity_raw": 1738.5,
+        "outlier": 0.333,
+        "outlier_raw": 41.89,
+        "engagement_rate": 0.667,
+        "engagement_rate_raw": 9.4,
+        "intent": 0.333,
+        "intent_raw": 0.66
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - matcha drink",
+        "lens": "both",
+        "summary": "Barista stone-mills matcha then whisks it at the counter; slow-motion pour over a strawberry layer",
+        "product": {
+         "worth_developing": true,
+         "idea": "Whisked-to-order matcha with a fruit layer",
+         "why_people_react": "The visible milling and whisking signals quality; saves are high because people plan a visit",
+         "omi_adaptation": "Make the whisk a counter ritual at OMI matcha outlets and add a strawberry or yuzu layer drink at A$9–10",
+         "angle": "presentation",
+         "fit": 5,
+         "effort": "low",
+         "omi_brand": "Matcha Bar"
+        },
+        "content": {
+         "hook": "Stone mill turning, close-up sound",
+         "format": "Craft ritual",
+         "why_it_works": "Process + payoff: viewers trust what they see made",
+         "remake_for_omi": [
+          "Mill close-up",
+          "Sieve and whisk",
+          "Strawberry layer in cup",
+          "Slow pour",
+          "Hand-off to customer"
+         ],
+         "caption_and_audio": "Short caption naming the drink; real café sound",
+         "best_platforms": "Instagram Reels, TikTok, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "P4",
+         "series": "Behind Every Bowl",
+         "believe": "Our matcha is made properly, by hand, every time",
+         "evidence_needed": "Which tea and mill we really use, and the barista who trained on it"
+        },
+        "copy_risk": "Film our own staff and cups; don't name the café"
+       }
+      },
+      {
+       "platform": "instagram",
+       "post_id": "a2",
+       "url": "https://www.instagram.com/explore/tags/brisbanefood/",
+       "bucket": "japanese",
+       "keyword": "brisbanefood",
+       "caption": "Taiyaki soft serve with a matcha swirl 🐟",
+       "creator": "bris.dessert.club",
+       "followers": 15500,
+       "published_at": "2026-12-20T14:09:09.905485+00:00",
+       "likes": 38000,
+       "comments": 1500,
+       "shares": 3900,
+       "saves": 6400,
+       "views": 610000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "australia",
+       "engagement": 83700,
+       "score": 45.0,
+       "signals": {
+        "velocity": 0.0,
+        "velocity_raw": 2325.0,
+        "outlier": 0.5,
+        "outlier_raw": 39.35,
+        "engagement_rate": 0.5,
+        "engagement_rate_raw": 5.4,
+        "intent": 1.0,
+        "intent_raw": 0.49
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - dessert",
+        "lens": "product",
+        "summary": "Fish-shaped taiyaki cone filled with matcha and vanilla soft serve",
+        "product": {
+         "worth_developing": true,
+         "idea": "Taiyaki cone soft serve",
+         "why_people_react": "The shape is the hook; people tag friends",
+         "omi_adaptation": "Taiyaki soft serve as a summer dessert add-on at matcha outlets, A$8–9",
+         "angle": "new product",
+         "fit": 4,
+         "effort": "medium",
+         "omi_brand": "Gelato"
+        },
+        "content": {
+         "hook": "Cone held up against the sky",
+         "format": "Hero product shot",
+         "why_it_works": "Novel shape + colour contrast",
+         "remake_for_omi": [
+          "Hand holds cone to camera",
+          "Swirl being piped",
+          "Bite"
+         ],
+         "caption_and_audio": "One-line caption + location",
+         "best_platforms": "Instagram, TikTok",
+         "fit": 4,
+         "trust_code": "P3",
+         "series": "Product Innovation",
+         "believe": "OMI keeps trying new things that are fun to eat",
+         "evidence_needed": "The tests and failed versions before launch"
+        },
+        "copy_risk": "Don't reuse their footage"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Japanese food",
+     "lens": "Content inspiration",
+     "zh": "日本料理 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "a1",
+       "url": "https://www.tiktok.com/tag/sydneyfood",
+       "bucket": "japanese",
+       "keyword": "sydneyfood",
+       "caption": "POV: you have $50 at a Sydney sushi train",
+       "creator": "sushi.syd",
+       "followers": 9600,
+       "published_at": "2026-12-20T00:09:09.905485+00:00",
+       "likes": 96000,
+       "comments": 4100,
+       "shares": 8800,
+       "saves": 12000,
+       "views": 1400000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "australia",
+       "engagement": 191500,
+       "score": 90.0,
+       "signals": {
+        "velocity": 1.0,
+        "velocity_raw": 3830.0,
+        "outlier": 1.0,
+        "outlier_raw": 145.83,
+        "engagement_rate": 1.0,
+        "engagement_rate_raw": 19.95,
+        "intent": 0.5,
+        "intent_raw": 0.43
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - conveyor sushi",
+        "lens": "content",
+        "summary": "Creator picks plates on a A$50 budget with a running total on screen",
+        "product": {
+         "worth_developing": false,
+         "idea": "Value plate bundles",
+         "why_people_react": "Comments compare totals: price-sensitive audience",
+         "omi_adaptation": "A '$50 sushi challenge' set could test well",
+         "angle": "format / ordering ritual",
+         "fit": 3,
+         "effort": "low",
+         "omi_brand": "OMI 380"
+        },
+        "content": {
+         "hook": "'I have $50' + conveyor",
+         "format": "Budget challenge",
+         "why_it_works": "Value shock + game tension",
+         "remake_for_omi": [
+          "Show the budget",
+          "Pick plates, total updates",
+          "Mid-point 'uh oh'",
+          "Final total",
+          "Best plate"
+         ],
+         "caption_and_audio": "Caption with the final total",
+         "best_platforms": "TikTok, Reels",
+         "fit": 5,
+         "trust_code": "P2",
+         "series": "Product Innovation",
+         "believe": "OMI is fair value and shows the price openly",
+         "evidence_needed": "Current menu prices; no reward for the creator's verdict"
+        },
+        "copy_risk": "Use our own outlet and current prices"
+       }
+      },
+      {
+       "platform": "tiktok",
+       "post_id": "m2",
+       "url": "https://www.tiktok.com/tag/melbournefood",
+       "bucket": "japanese",
+       "keyword": "melbournefood",
+       "caption": "Rating every udon in a CBD food court so you don't have to",
+       "creator": "eats.with.liv",
+       "followers": 12800,
+       "published_at": "2026-12-20T20:09:09.905485+00:00",
+       "likes": 64000,
+       "comments": 3100,
+       "shares": 5200,
+       "saves": 7700,
+       "views": 880000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 124900,
+       "score": 68.3,
+       "signals": {
+        "velocity": 1.0,
+        "velocity_raw": 4163.33,
+        "outlier": 0.667,
+        "outlier_raw": 68.75,
+        "engagement_rate": 1.0,
+        "engagement_rate_raw": 9.76,
+        "intent": 0.0,
+        "intent_raw": 0.41
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - udon",
+        "lens": "content",
+        "summary": "Creator rates five udon bowls from one food court, quick cuts and a score on screen",
+        "product": {
+         "worth_developing": false,
+         "idea": "Value udon bowls",
+         "why_people_react": "Comments argue about the best bowl and price",
+         "omi_adaptation": "Could test a A$15 lunch udon set",
+         "angle": "format / ordering ritual",
+         "fit": 3,
+         "effort": "low",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Five bowls lined up, 'which is best?'",
+         "format": "Rate everything",
+         "why_it_works": "List + opinion makes people comment their own pick",
+         "remake_for_omi": [
+          "Line up 5 OMI udon bowls",
+          "1 bite each, score on screen",
+          "Best and worst",
+          "Ask viewers for their pick"
+         ],
+         "caption_and_audio": "Title: 'Rating every udon at ___'",
+         "best_platforms": "TikTok, Reels",
+         "fit": 5,
+         "trust_code": "E5",
+         "series": "Customer Voice",
+         "believe": "Real people rate us honestly, and we are worth it",
+         "evidence_needed": "Real, unpaid guest ratings filmed with consent"
+        },
+        "copy_risk": "Rate only our own menu; don't criticise named competitors"
+       }
+      },
+      {
+       "platform": "instagram",
+       "post_id": "m1",
+       "url": "https://www.instagram.com/explore/tags/melbournecafe/",
+       "bucket": "japanese",
+       "keyword": "melbournecafe",
+       "caption": "Stone-milled matcha, whisked to order. Worth the queue?",
+       "creator": "cbd.sips",
+       "followers": 7400,
+       "published_at": "2026-12-20T10:09:09.905485+00:00",
+       "likes": 21000,
+       "comments": 980,
+       "shares": 1600,
+       "saves": 9800,
+       "views": 310000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 69540,
+       "score": 48.3,
+       "signals": {
+        "velocity": 0.667,
+        "velocity_raw": 1738.5,
+        "outlier": 0.333,
+        "outlier_raw": 41.89,
+        "engagement_rate": 0.667,
+        "engagement_rate_raw": 9.4,
+        "intent": 0.333,
+        "intent_raw": 0.66
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - matcha drink",
+        "lens": "both",
+        "summary": "Barista stone-mills matcha then whisks it at the counter; slow-motion pour over a strawberry layer",
+        "product": {
+         "worth_developing": true,
+         "idea": "Whisked-to-order matcha with a fruit layer",
+         "why_people_react": "The visible milling and whisking signals quality; saves are high because people plan a visit",
+         "omi_adaptation": "Make the whisk a counter ritual at OMI matcha outlets and add a strawberry or yuzu layer drink at A$9–10",
+         "angle": "presentation",
+         "fit": 5,
+         "effort": "low",
+         "omi_brand": "Matcha Bar"
+        },
+        "content": {
+         "hook": "Stone mill turning, close-up sound",
+         "format": "Craft ritual",
+         "why_it_works": "Process + payoff: viewers trust what they see made",
+         "remake_for_omi": [
+          "Mill close-up",
+          "Sieve and whisk",
+          "Strawberry layer in cup",
+          "Slow pour",
+          "Hand-off to customer"
+         ],
+         "caption_and_audio": "Short caption naming the drink; real café sound",
+         "best_platforms": "Instagram Reels, TikTok, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "P4",
+         "series": "Behind Every Bowl",
+         "believe": "Our matcha is made properly, by hand, every time",
+         "evidence_needed": "Which tea and mill we really use, and the barista who trained on it"
+        },
+        "copy_risk": "Film our own staff and cups; don't name the café"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Product inspiration",
+     "zh": "其他菜系 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "xiaohongshu",
+       "post_id": "m4",
+       "url": "https://www.xiaohongshu.com/search_result?keyword=墨尔本美食",
+       "bucket": "other",
+       "keyword": "墨尔本美食",
+       "caption": "墨尔本麻辣烫自选攻略 | 一碗不踩雷",
+       "creator": "吃在墨尔本",
+       "followers": 21000,
+       "published_at": "2026-12-19T04:09:09.905485+00:00",
+       "likes": 15000,
+       "comments": 1100,
+       "shares": 2600,
+       "saves": 11800,
+       "views": 0,
+       "thumbnail": "",
+       "media_type": "carousel",
+       "region": "melbourne",
+       "engagement": 75900,
+       "score": 30.0,
+       "signals": {
+        "velocity": 0.333,
+        "velocity_raw": 1084.29,
+        "outlier": 0.0,
+        "outlier_raw": 36.14,
+        "engagement_rate": 0.0,
+        "engagement_rate_raw": 3.61,
+        "intent": 1.0,
+        "intent_raw": 0.76
+       },
+       "analysis": {
+        "bucket": "other",
+        "cuisine": "Chinese - mala tang",
+        "lens": "product",
+        "summary": "Guide to building a self-pick mala tang bowl priced by weight",
+        "product": {
+         "worth_developing": true,
+         "idea": "Self-pick bowl priced by weight",
+         "why_people_react": "High saves: a guide people use when ordering",
+         "omi_adaptation": "Self-pick topping bar for ramen or udon, priced per item",
+         "angle": "format / ordering ritual",
+         "fit": 4,
+         "effort": "high",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Overhead bowl, 'never fail' title",
+         "format": "Guide carousel",
+         "why_it_works": "Utility content gets saved and shared",
+         "remake_for_omi": [
+          "Overhead bowl",
+          "Ingredient grid",
+          "Price breakdown",
+          "Final bowl"
+         ],
+         "caption_and_audio": "Title promises a guaranteed result",
+         "best_platforms": "Xiaohongshu, Instagram carousel",
+         "fit": 4,
+         "trust_code": "E1",
+         "series": "Customer Voice",
+         "believe": "OMI makes it easy to get exactly what I want",
+         "evidence_needed": "A real guest building their own order, with consent"
+        },
+        "copy_risk": "Write our own guide; don't copy their images"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Content inspiration",
+     "zh": "其他菜系 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "a3",
+       "url": "https://www.tiktok.com/tag/foodtokaustralia",
+       "bucket": "other",
+       "keyword": "foodtokaustralia",
+       "caption": "Gochujang smash burger, crispy edges ASMR",
+       "creator": "burger.boy.perth",
+       "followers": 31000,
+       "published_at": "2026-12-20T06:09:09.905485+00:00",
+       "likes": 72000,
+       "comments": 2300,
+       "shares": 4100,
+       "saves": 5200,
+       "views": 1100000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "australia",
+       "engagement": 116100,
+       "score": 15.0,
+       "signals": {
+        "velocity": 0.5,
+        "velocity_raw": 2638.64,
+        "outlier": 0.0,
+        "outlier_raw": 35.48,
+        "engagement_rate": 0.0,
+        "engagement_rate_raw": 3.75,
+        "intent": 0.0,
+        "intent_raw": 0.32
+       },
+       "analysis": {
+        "bucket": "other",
+        "cuisine": "Korean fusion - burger",
+        "lens": "content",
+        "summary": "Smash burger with gochujang glaze, loud press and crispy-edge close-up",
+        "product": {
+         "worth_developing": false,
+         "idea": "Korean-glazed burger",
+         "why_people_react": "Fusion interest but not OMI's category",
+         "omi_adaptation": "Possible katsu-burger LTO later",
+         "angle": "recipe twist",
+         "fit": 2,
+         "effort": "medium",
+         "omi_brand": "OMI Wagyu"
+        },
+        "content": {
+         "hook": "Patty hits the grill with a loud press",
+         "format": "ASMR cook",
+         "why_it_works": "Sound-led satisfaction",
+         "remake_for_omi": [
+          "Press",
+          "Glaze",
+          "Cheese melt",
+          "Cut in half"
+         ],
+         "caption_and_audio": "No music, real sound",
+         "best_platforms": "TikTok, Reels",
+         "fit": 4,
+         "trust_code": "P3",
+         "series": "Product Innovation",
+         "believe": "OMI tries bold flavours but keeps its own style",
+         "evidence_needed": "What we tested and why we kept or dropped it"
+        },
+        "copy_risk": "Format only"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "melbourne",
+   "label": "Melbourne",
+   "label_zh": "墨尔本",
+   "brief": {
+    "headline": "Melbourne saves what it can plan around: whisked matcha, torched salmon don and ordering guides top the week",
+    "themes": [
+     "Saves outweigh likes on Xiaohongshu: Melbourne's Chinese-speaking diners bookmark solo-meal and ordering guides",
+     "Craft rituals (stone milling, torching) beat plain food shots"
+    ],
+    "actions": [
+     "Launch an aburi salmon don solo set and post a 墨尔本日料 Xiaohongshu note",
+     "Film a 'rating every udon on our menu' video",
+     "Make the matcha whisk visible at the counter and film it"
+    ],
+    "watchlist": [
+     "Self-pick, priced-by-weight bowls: high saves, but would need kitchen changes"
+    ]
+   },
+   "rising": [
+    {
+     "keyword": "melbournefood",
+     "bucket": "japanese",
+     "engagement": 124900,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "墨尔本美食",
+     "bucket": "other",
+     "engagement": 75900,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "melbournecafe",
+     "bucket": "japanese",
+     "engagement": 69540,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "墨尔本日料",
+     "bucket": "japanese",
+     "engagement": 39040,
+     "posts": 1,
+     "growth_pct": null
+    }
+   ],
+   "sections": [
+    {
+     "bucket": "Japanese food",
+     "lens": "Product inspiration",
+     "zh": "日本料理 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "xiaohongshu",
+       "post_id": "m3",
+       "url": "https://www.xiaohongshu.com/search_result?keyword=墨尔本日料",
+       "bucket": "japanese",
+       "keyword": "墨尔本日料",
+       "caption": "墨尔本CBD 新开的炙烤三文鱼丼 | 一人食也很满足",
+       "creator": "墨村吃货小宁",
+       "followers": 5300,
+       "published_at": "2026-12-19T14:09:09.905485+00:00",
+       "likes": 9200,
+       "comments": 640,
+       "shares": 880,
+       "saves": 6100,
+       "views": 0,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 39040,
+       "score": 53.3,
+       "signals": {
+        "velocity": 0.0,
+        "velocity_raw": 650.67,
+        "outlier": 1.0,
+        "outlier_raw": 73.66,
+        "engagement_rate": 0.333,
+        "engagement_rate_raw": 7.37,
+        "intent": 0.667,
+        "intent_raw": 0.72
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - donburi",
+        "lens": "product",
+        "summary": "Torched salmon don with an onsen egg, shot overhead with a blowtorch moment",
+        "product": {
+         "worth_developing": true,
+         "idea": "Aburi (torched) salmon don with onsen egg",
+         "why_people_react": "Saves are two thirds of likes: people bookmark it for a solo meal",
+         "omi_adaptation": "Aburi salmon don as a weekday solo-diner set at A$19–22, torch finish at the pass",
+         "angle": "new product",
+         "fit": 5,
+         "effort": "medium",
+         "omi_brand": "OMI 380"
+        },
+        "content": {
+         "hook": "Blowtorch flame on salmon",
+         "format": "Torch reveal",
+         "why_it_works": "Fire + sizzle stops the scroll",
+         "remake_for_omi": [
+          "Raw salmon on rice",
+          "Torch close-up",
+          "Onsen egg drop",
+          "Chopsticks lift"
+         ],
+         "caption_and_audio": "Chinese title with 墨尔本 + dish name",
+         "best_platforms": "Xiaohongshu, Instagram",
+         "fit": 4,
+         "trust_code": "P1",
+         "series": "Behind Every Bowl",
+         "believe": "Each bowl is finished fresh in front of me",
+         "evidence_needed": "The actual torch step at our pass and who does it"
+        },
+        "copy_risk": "Use our own dish photos"
+       }
+      },
+      {
+       "platform": "instagram",
+       "post_id": "m1",
+       "url": "https://www.instagram.com/explore/tags/melbournecafe/",
+       "bucket": "japanese",
+       "keyword": "melbournecafe",
+       "caption": "Stone-milled matcha, whisked to order. Worth the queue?",
+       "creator": "cbd.sips",
+       "followers": 7400,
+       "published_at": "2026-12-20T10:09:09.905485+00:00",
+       "likes": 21000,
+       "comments": 980,
+       "shares": 1600,
+       "saves": 9800,
+       "views": 310000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 69540,
+       "score": 48.3,
+       "signals": {
+        "velocity": 0.667,
+        "velocity_raw": 1738.5,
+        "outlier": 0.333,
+        "outlier_raw": 41.89,
+        "engagement_rate": 0.667,
+        "engagement_rate_raw": 9.4,
+        "intent": 0.333,
+        "intent_raw": 0.66
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - matcha drink",
+        "lens": "both",
+        "summary": "Barista stone-mills matcha then whisks it at the counter; slow-motion pour over a strawberry layer",
+        "product": {
+         "worth_developing": true,
+         "idea": "Whisked-to-order matcha with a fruit layer",
+         "why_people_react": "The visible milling and whisking signals quality; saves are high because people plan a visit",
+         "omi_adaptation": "Make the whisk a counter ritual at OMI matcha outlets and add a strawberry or yuzu layer drink at A$9–10",
+         "angle": "presentation",
+         "fit": 5,
+         "effort": "low",
+         "omi_brand": "Matcha Bar"
+        },
+        "content": {
+         "hook": "Stone mill turning, close-up sound",
+         "format": "Craft ritual",
+         "why_it_works": "Process + payoff: viewers trust what they see made",
+         "remake_for_omi": [
+          "Mill close-up",
+          "Sieve and whisk",
+          "Strawberry layer in cup",
+          "Slow pour",
+          "Hand-off to customer"
+         ],
+         "caption_and_audio": "Short caption naming the drink; real café sound",
+         "best_platforms": "Instagram Reels, TikTok, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "P4",
+         "series": "Behind Every Bowl",
+         "believe": "Our matcha is made properly, by hand, every time",
+         "evidence_needed": "Which tea and mill we really use, and the barista who trained on it"
+        },
+        "copy_risk": "Film our own staff and cups; don't name the café"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Japanese food",
+     "lens": "Content inspiration",
+     "zh": "日本料理 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "m2",
+       "url": "https://www.tiktok.com/tag/melbournefood",
+       "bucket": "japanese",
+       "keyword": "melbournefood",
+       "caption": "Rating every udon in a CBD food court so you don't have to",
+       "creator": "eats.with.liv",
+       "followers": 12800,
+       "published_at": "2026-12-20T20:09:09.905485+00:00",
+       "likes": 64000,
+       "comments": 3100,
+       "shares": 5200,
+       "saves": 7700,
+       "views": 880000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 124900,
+       "score": 68.3,
+       "signals": {
+        "velocity": 1.0,
+        "velocity_raw": 4163.33,
+        "outlier": 0.667,
+        "outlier_raw": 68.75,
+        "engagement_rate": 1.0,
+        "engagement_rate_raw": 9.76,
+        "intent": 0.0,
+        "intent_raw": 0.41
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - udon",
+        "lens": "content",
+        "summary": "Creator rates five udon bowls from one food court, quick cuts and a score on screen",
+        "product": {
+         "worth_developing": false,
+         "idea": "Value udon bowls",
+         "why_people_react": "Comments argue about the best bowl and price",
+         "omi_adaptation": "Could test a A$15 lunch udon set",
+         "angle": "format / ordering ritual",
+         "fit": 3,
+         "effort": "low",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Five bowls lined up, 'which is best?'",
+         "format": "Rate everything",
+         "why_it_works": "List + opinion makes people comment their own pick",
+         "remake_for_omi": [
+          "Line up 5 OMI udon bowls",
+          "1 bite each, score on screen",
+          "Best and worst",
+          "Ask viewers for their pick"
+         ],
+         "caption_and_audio": "Title: 'Rating every udon at ___'",
+         "best_platforms": "TikTok, Reels",
+         "fit": 5,
+         "trust_code": "E5",
+         "series": "Customer Voice",
+         "believe": "Real people rate us honestly, and we are worth it",
+         "evidence_needed": "Real, unpaid guest ratings filmed with consent"
+        },
+        "copy_risk": "Rate only our own menu; don't criticise named competitors"
+       }
+      },
+      {
+       "platform": "instagram",
+       "post_id": "m1",
+       "url": "https://www.instagram.com/explore/tags/melbournecafe/",
+       "bucket": "japanese",
+       "keyword": "melbournecafe",
+       "caption": "Stone-milled matcha, whisked to order. Worth the queue?",
+       "creator": "cbd.sips",
+       "followers": 7400,
+       "published_at": "2026-12-20T10:09:09.905485+00:00",
+       "likes": 21000,
+       "comments": 980,
+       "shares": 1600,
+       "saves": 9800,
+       "views": 310000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "melbourne",
+       "engagement": 69540,
+       "score": 48.3,
+       "signals": {
+        "velocity": 0.667,
+        "velocity_raw": 1738.5,
+        "outlier": 0.333,
+        "outlier_raw": 41.89,
+        "engagement_rate": 0.667,
+        "engagement_rate_raw": 9.4,
+        "intent": 0.333,
+        "intent_raw": 0.66
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - matcha drink",
+        "lens": "both",
+        "summary": "Barista stone-mills matcha then whisks it at the counter; slow-motion pour over a strawberry layer",
+        "product": {
+         "worth_developing": true,
+         "idea": "Whisked-to-order matcha with a fruit layer",
+         "why_people_react": "The visible milling and whisking signals quality; saves are high because people plan a visit",
+         "omi_adaptation": "Make the whisk a counter ritual at OMI matcha outlets and add a strawberry or yuzu layer drink at A$9–10",
+         "angle": "presentation",
+         "fit": 5,
+         "effort": "low",
+         "omi_brand": "Matcha Bar"
+        },
+        "content": {
+         "hook": "Stone mill turning, close-up sound",
+         "format": "Craft ritual",
+         "why_it_works": "Process + payoff: viewers trust what they see made",
+         "remake_for_omi": [
+          "Mill close-up",
+          "Sieve and whisk",
+          "Strawberry layer in cup",
+          "Slow pour",
+          "Hand-off to customer"
+         ],
+         "caption_and_audio": "Short caption naming the drink; real café sound",
+         "best_platforms": "Instagram Reels, TikTok, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "P4",
+         "series": "Behind Every Bowl",
+         "believe": "Our matcha is made properly, by hand, every time",
+         "evidence_needed": "Which tea and mill we really use, and the barista who trained on it"
+        },
+        "copy_risk": "Film our own staff and cups; don't name the café"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Product inspiration",
+     "zh": "其他菜系 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "xiaohongshu",
+       "post_id": "m4",
+       "url": "https://www.xiaohongshu.com/search_result?keyword=墨尔本美食",
+       "bucket": "other",
+       "keyword": "墨尔本美食",
+       "caption": "墨尔本麻辣烫自选攻略 | 一碗不踩雷",
+       "creator": "吃在墨尔本",
+       "followers": 21000,
+       "published_at": "2026-12-19T04:09:09.905485+00:00",
+       "likes": 15000,
+       "comments": 1100,
+       "shares": 2600,
+       "saves": 11800,
+       "views": 0,
+       "thumbnail": "",
+       "media_type": "carousel",
+       "region": "melbourne",
+       "engagement": 75900,
+       "score": 30.0,
+       "signals": {
+        "velocity": 0.333,
+        "velocity_raw": 1084.29,
+        "outlier": 0.0,
+        "outlier_raw": 36.14,
+        "engagement_rate": 0.0,
+        "engagement_rate_raw": 3.61,
+        "intent": 1.0,
+        "intent_raw": 0.76
+       },
+       "analysis": {
+        "bucket": "other",
+        "cuisine": "Chinese - mala tang",
+        "lens": "product",
+        "summary": "Guide to building a self-pick mala tang bowl priced by weight",
+        "product": {
+         "worth_developing": true,
+         "idea": "Self-pick bowl priced by weight",
+         "why_people_react": "High saves: a guide people use when ordering",
+         "omi_adaptation": "Self-pick topping bar for ramen or udon, priced per item",
+         "angle": "format / ordering ritual",
+         "fit": 4,
+         "effort": "high",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Overhead bowl, 'never fail' title",
+         "format": "Guide carousel",
+         "why_it_works": "Utility content gets saved and shared",
+         "remake_for_omi": [
+          "Overhead bowl",
+          "Ingredient grid",
+          "Price breakdown",
+          "Final bowl"
+         ],
+         "caption_and_audio": "Title promises a guaranteed result",
+         "best_platforms": "Xiaohongshu, Instagram carousel",
+         "fit": 4,
+         "trust_code": "E1",
+         "series": "Customer Voice",
+         "believe": "OMI makes it easy to get exactly what I want",
+         "evidence_needed": "A real guest building their own order, with consent"
+        },
+        "copy_risk": "Write our own guide; don't copy their images"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Content inspiration",
+     "zh": "其他菜系 · 内容灵感",
+     "key": "content",
+     "cards": []
+    }
+   ]
+  },
+  {
+   "key": "japan",
+   "label": "Japan",
+   "label_zh": "日本",
+   "brief": {
+    "headline": "Japan leans into limited editions: seasonal colour drinks and noodle-texture close-ups lead",
+    "themes": [
+     "期間限定 (limited-time) posts get the highest saves: colour + scarcity",
+     "Texture close-ups (glossy tsukemen, noodle lifts) loop well",
+     "Craft mini-documentaries about makers keep long watch times on YouTube"
+    ],
+    "actions": [
+     "Plan a sakura-matcha spring LTO for Australia's September–October",
+     "Shoot a slow-motion noodle lift for every ramen and udon bowl",
+     "Start a monthly 'chef at 5am' short series"
+    ],
+    "watchlist": [
+     "Tsukemen as a summer ramen item",
+     "Korean tanghulu in Tokyo: watch, but not OMI's category"
+    ]
+   },
+   "rising": [
+    {
+     "keyword": "期間限定",
+     "bucket": "japanese",
+     "engagement": 323200,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "東京グルメ",
+     "bucket": "japanese",
+     "engagement": 152800,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "新商品",
+     "bucket": "other",
+     "engagement": 109400,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "新メニュー",
+     "bucket": "japanese",
+     "engagement": 65100,
+     "posts": 1,
+     "growth_pct": null
+    }
+   ],
+   "sections": [
+    {
+     "bucket": "Japanese food",
+     "lens": "Product inspiration",
+     "zh": "日本料理 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "j1",
+       "url": "https://www.tiktok.com/tag/期間限定",
+       "bucket": "japanese",
+       "keyword": "期間限定",
+       "caption": "期間限定の桜抹茶フラペチーノ、色が可愛すぎる",
+       "creator": "tokyo.sweets.log",
+       "followers": 42000,
+       "published_at": "2026-12-20T20:09:09.905485+00:00",
+       "likes": 188000,
+       "comments": 3600,
+       "shares": 9100,
+       "saves": 22000,
+       "views": 2900000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "japan",
+       "engagement": 323200,
+       "score": 93.3,
+       "signals": {
+        "velocity": 1.0,
+        "velocity_raw": 10773.33,
+        "outlier": 1.0,
+        "outlier_raw": 69.05,
+        "engagement_rate": 1.0,
+        "engagement_rate_raw": 7.7,
+        "intent": 0.667,
+        "intent_raw": 0.38
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - seasonal matcha drink",
+        "lens": "product",
+        "summary": "Sakura-matcha layered drink for spring, pink over green",
+        "product": {
+         "worth_developing": true,
+         "idea": "Sakura-matcha seasonal drink",
+         "why_people_react": "Limited time + colour drives saves and visits",
+         "omi_adaptation": "Spring LTO for Australian September–October: sakura-matcha latte at matcha outlets",
+         "angle": "presentation",
+         "fit": 5,
+         "effort": "low",
+         "omi_brand": "Matcha Bar"
+        },
+        "content": {
+         "hook": "Pink and green layers in sunlight",
+         "format": "Seasonal limited reveal",
+         "why_it_works": "Scarcity + colour",
+         "remake_for_omi": [
+          "Cup against blossom or pink backdrop",
+          "Pour",
+          "Stir slow-mo",
+          "Price + 'limited' text"
+         ],
+         "caption_and_audio": "'Limited until ___' in caption",
+         "best_platforms": "TikTok, Reels, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "P3",
+         "series": "Product Innovation",
+         "believe": "OMI marks the seasons with something worth waiting for",
+         "evidence_needed": "Approved seasonal recipe and launch date"
+        },
+        "copy_risk": "Use our own cups; avoid chain trademarks"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Japanese food",
+     "lens": "Content inspiration",
+     "zh": "日本料理 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "instagram",
+       "post_id": "j2",
+       "url": "https://www.instagram.com/explore/tags/東京グルメ/",
+       "bucket": "japanese",
+       "keyword": "東京グルメ",
+       "caption": "つけ麺のリフト、麺の艶がすごい",
+       "creator": "ramen.tokyo.diary",
+       "followers": 26000,
+       "published_at": "2026-12-19T22:09:09.905485+00:00",
+       "likes": 84000,
+       "comments": 1200,
+       "shares": 2300,
+       "saves": 14000,
+       "views": 1300000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "japan",
+       "engagement": 152800,
+       "score": 63.3,
+       "signals": {
+        "velocity": 0.333,
+        "velocity_raw": 2938.46,
+        "outlier": 0.667,
+        "outlier_raw": 50.0,
+        "engagement_rate": 0.667,
+        "engagement_rate_raw": 5.88,
+        "intent": 1.0,
+        "intent_raw": 0.43
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - tsukemen",
+        "lens": "content",
+        "summary": "Slow-motion noodle lift from thick dipping broth",
+        "product": {
+         "worth_developing": true,
+         "idea": "Tsukemen (dipping ramen)",
+         "why_people_react": "Comments ask where; saves for a Tokyo trip",
+         "omi_adaptation": "Tsukemen as a summer item at OMI ramen outlets",
+         "angle": "new product",
+         "fit": 4,
+         "effort": "medium",
+         "omi_brand": "OMI 380"
+        },
+        "content": {
+         "hook": "Noodles lifted from broth, glossy",
+         "format": "Noodle lift slow-mo",
+         "why_it_works": "Texture close-up, loops well",
+         "remake_for_omi": [
+          "Bowl overhead",
+          "Chopsticks lift slow-mo",
+          "Dip",
+          "Slurp"
+         ],
+         "caption_and_audio": "Short caption, shop sound",
+         "best_platforms": "Instagram, TikTok",
+         "fit": 5,
+         "trust_code": "P4",
+         "series": "Behind Every Bowl",
+         "believe": "The noodles and broth are made with care",
+         "evidence_needed": "The ramen machine from Japan and the person who runs it (lead; verify)"
+        },
+        "copy_risk": "Film our own bowls"
+       }
+      },
+      {
+       "platform": "youtube",
+       "post_id": "j3",
+       "url": "https://www.youtube.com/results?search_query=新メニュー+shorts",
+       "bucket": "japanese",
+       "keyword": "新メニュー",
+       "caption": "5時からうどんを打つ職人の一日",
+       "creator": "udon.shokunin.ch",
+       "followers": 88000,
+       "published_at": "2026-12-18T08:09:09.905485+00:00",
+       "likes": 51000,
+       "comments": 1900,
+       "shares": 2100,
+       "saves": 0,
+       "views": 1600000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "japan",
+       "engagement": 65100,
+       "score": 0.0,
+       "signals": {
+        "velocity": 0.0,
+        "velocity_raw": 723.33,
+        "outlier": 0.0,
+        "outlier_raw": 18.18,
+        "engagement_rate": 0.0,
+        "engagement_rate_raw": 0.74,
+        "intent": 0.0,
+        "intent_raw": 0.13
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - udon",
+        "lens": "content",
+        "summary": "A day with an udon maker from 5am dough to first customer",
+        "product": {
+         "worth_developing": false,
+         "idea": "Handmade noodle story",
+         "why_people_react": "Craft respect, not a product signal",
+         "omi_adaptation": "Origin-story series for OMI chefs",
+         "angle": "format / ordering ritual",
+         "fit": 3,
+         "effort": "medium",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Dark kitchen, 5am, flour dust",
+         "format": "Craft mini-doc",
+         "why_it_works": "Craft + early-morning effort earns respect",
+         "remake_for_omi": [
+          "5am prep",
+          "Dough kneading",
+          "Cutting",
+          "First bowl served",
+          "Chef's one line"
+         ],
+         "caption_and_audio": "Story caption; quiet music",
+         "best_platforms": "YouTube Shorts, Facebook",
+         "fit": 4,
+         "trust_code": "C3",
+         "series": "People of OMI",
+         "believe": "The people behind the food are learning and growing here",
+         "evidence_needed": "A real team member's day, filmed with their consent"
+        },
+        "copy_risk": "Use our own chefs' stories"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Product inspiration",
+     "zh": "其他菜系 · 产品灵感",
+     "key": "product",
+     "cards": []
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Content inspiration",
+     "zh": "其他菜系 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "j4",
+       "url": "https://www.tiktok.com/tag/新商品",
+       "bucket": "other",
+       "keyword": "新商品",
+       "caption": "新大久保の新作いちごタンフル食べ比べ",
+       "creator": "shinokubo.walk",
+       "followers": 19000,
+       "published_at": "2026-12-21T00:09:09.905485+00:00",
+       "likes": 67000,
+       "comments": 2800,
+       "shares": 3400,
+       "saves": 5100,
+       "views": 900000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "japan",
+       "engagement": 109400,
+       "score": 43.3,
+       "signals": {
+        "velocity": 0.667,
+        "velocity_raw": 4207.69,
+        "outlier": 0.333,
+        "outlier_raw": 47.37,
+        "engagement_rate": 0.333,
+        "engagement_rate_raw": 5.76,
+        "intent": 0.333,
+        "intent_raw": 0.31
+       },
+       "analysis": {
+        "bucket": "other",
+        "cuisine": "Korean - tanghulu",
+        "lens": "content",
+        "summary": "Comparing new strawberry tanghulu from three Shin-Okubo stalls",
+        "product": {
+         "worth_developing": false,
+         "idea": "Candy-coated fruit",
+         "why_people_react": "Seasonal Korean snack trend in Tokyo",
+         "omi_adaptation": "None for OMI",
+         "angle": "recipe twist",
+         "fit": 2,
+         "effort": "low",
+         "omi_brand": "Bekari"
+        },
+        "content": {
+         "hook": "Crunch on first bite",
+         "format": "Taste-test comparison",
+         "why_it_works": "Crunch sound + verdict",
+         "remake_for_omi": [
+          "3 items in a row",
+          "Bite each",
+          "Rank"
+         ],
+         "caption_and_audio": "'Which is best?' caption",
+         "best_platforms": "TikTok, Reels",
+         "fit": 4,
+         "trust_code": "E2",
+         "series": "You Said, We Changed",
+         "believe": "OMI listens and improves",
+         "evidence_needed": "A real guest comment and the change we made"
+        },
+        "copy_risk": "Format only"
+       }
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "key": "world",
+   "label": "Whole world",
+   "label_zh": "全球",
+   "brief": {
+    "headline": "Small-account onigiri and matcha posts reach 100x+ their followers: format beats fame this week",
+    "themes": [
+     "Build-your-own and choice formats get high comments and saves",
+     "Matcha keeps spreading through layered, photogenic drinks",
+     "Trend-on-trend desserts borrow attention from flavours people already know"
+    ],
+    "actions": [
+     "Film an 'Onigiri bar: what's your combo?' video at one outlet",
+     "Test a strawberry-matcha layered latte as a 4-week LTO",
+     "Shoot 3 ASMR cut-reveal loops: katsu sando, tamago sando, maki"
+    ],
+    "watchlist": [
+     "Dubai-chocolate crunch on Japanese desserts: test only if it keeps rising",
+     "Lunch mini-omakase: comparison videos are popular, but numbers may come from one big creator"
+    ]
+   },
+   "rising": [
+    {
+     "keyword": "onigiri",
+     "bucket": "japanese",
+     "engagement": 797400,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "dubaichocolate",
+     "bucket": "other",
+     "engagement": 571900,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "sando",
+     "bucket": "japanese",
+     "engagement": 179900,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "抹茶",
+     "bucket": "japanese",
+     "engagement": 164500,
+     "posts": 1,
+     "growth_pct": null
+    },
+    {
+     "keyword": "omakase",
+     "bucket": "japanese",
+     "engagement": 101500,
+     "posts": 1,
+     "growth_pct": null
+    }
+   ],
+   "sections": [
+    {
+     "bucket": "Japanese food",
+     "lens": "Product inspiration",
+     "zh": "日本料理 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "w1",
+       "url": "https://www.tiktok.com/tag/onigiri",
+       "bucket": "japanese",
+       "keyword": "onigiri",
+       "caption": "Giant onigiri with 8 fillings, which one would you pick?",
+       "creator": "kome.daily",
+       "followers": 18400,
+       "published_at": "2026-12-19T22:09:09.905485+00:00",
+       "likes": 412000,
+       "comments": 9800,
+       "shares": 31000,
+       "saves": 58000,
+       "views": 3900000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "world",
+       "engagement": 797400,
+       "score": 81.2,
+       "signals": {
+        "velocity": 1.0,
+        "velocity_raw": 15334.62,
+        "outlier": 0.75,
+        "outlier_raw": 211.96,
+        "engagement_rate": 1.0,
+        "engagement_rate_raw": 43.34,
+        "intent": 0.5,
+        "intent_raw": 0.45
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - onigiri",
+        "lens": "both",
+        "summary": "Shop staff builds an oversized onigiri; viewers vote on fillings in the comments",
+        "product": {
+         "worth_developing": true,
+         "idea": "Oversized build-your-own onigiri with a visible filling wall",
+         "why_people_react": "Abundance and choice; comments are people naming their combo",
+         "omi_adaptation": "Onigiri bar LTO with 6 fillings incl. 2 Australian twists (e.g. barramundi mayo), A$7–9, grab-and-go",
+         "angle": "new product",
+         "fit": 5,
+         "effort": "medium",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Rice slammed onto nori, 8 fillings in shot",
+         "format": "Pick-your-combo build",
+         "why_it_works": "Choice + comment bait",
+         "remake_for_omi": [
+          "Fillings in a row",
+          "Press rice",
+          "Fill 3 picks",
+          "Cut cross-section",
+          "'What's your combo?'"
+         ],
+         "caption_and_audio": "Question caption; platform-library audio",
+         "best_platforms": "TikTok, Reels, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "E2",
+         "series": "You Said, We Changed",
+         "believe": "Guests help shape what OMI makes",
+         "evidence_needed": "Real comment votes and the filling we actually added"
+        },
+        "copy_risk": "Don't reuse the shop's footage or name"
+       }
+      },
+      {
+       "platform": "xiaohongshu",
+       "post_id": "w2",
+       "url": "https://www.xiaohongshu.com/search_result?keyword=抹茶",
+       "bucket": "japanese",
+       "keyword": "抹茶",
+       "caption": "草莓抹茶云朵拿铁｜颜值天花板 分层教程",
+       "creator": "matcha日记",
+       "followers": 9200,
+       "published_at": "2026-12-19T04:09:09.905485+00:00",
+       "likes": 38000,
+       "comments": 1900,
+       "shares": 4200,
+       "saves": 26000,
+       "views": 0,
+       "thumbnail": "",
+       "media_type": "carousel",
+       "region": "world",
+       "engagement": 164500,
+       "score": 40.0,
+       "signals": {
+        "velocity": 0.25,
+        "velocity_raw": 2350.0,
+        "outlier": 0.25,
+        "outlier_raw": 178.8,
+        "engagement_rate": 0.25,
+        "engagement_rate_raw": 17.88,
+        "intent": 1.0,
+        "intent_raw": 0.73
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - matcha drink",
+        "lens": "product",
+        "summary": "Layered strawberry-matcha 'cloud' latte with a three-colour cross-section",
+        "product": {
+         "worth_developing": true,
+         "idea": "Strawberry matcha cloud latte",
+         "why_people_react": "Saves are 68% of likes: people bookmark it to make or order it",
+         "omi_adaptation": "Seasonal matcha drink in a clear cup to show layers, A$9–11",
+         "angle": "presentation",
+         "fit": 5,
+         "effort": "low",
+         "omi_brand": "Matcha Bar"
+        },
+        "content": {
+         "hook": "Side view of 3 layers by a window",
+         "format": "Step-by-step carousel",
+         "why_it_works": "The photo is the promise; steps make it achievable",
+         "remake_for_omi": [
+          "Hero glass",
+          "Purée pour",
+          "Milk",
+          "Matcha foam",
+          "Slow stir"
+         ],
+         "caption_and_audio": "Bilingual title: 草莓抹茶 / strawberry matcha",
+         "best_platforms": "Xiaohongshu, Instagram",
+         "fit": 4,
+         "trust_code": "P3",
+         "series": "Product Innovation",
+         "believe": "OMI drinks are made with thought, layer by layer",
+         "evidence_needed": "Approved recipe and the tests behind the layers"
+        },
+        "copy_risk": "Use our own cups and photos"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Japanese food",
+     "lens": "Content inspiration",
+     "zh": "日本料理 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "w1",
+       "url": "https://www.tiktok.com/tag/onigiri",
+       "bucket": "japanese",
+       "keyword": "onigiri",
+       "caption": "Giant onigiri with 8 fillings, which one would you pick?",
+       "creator": "kome.daily",
+       "followers": 18400,
+       "published_at": "2026-12-19T22:09:09.905485+00:00",
+       "likes": 412000,
+       "comments": 9800,
+       "shares": 31000,
+       "saves": 58000,
+       "views": 3900000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "world",
+       "engagement": 797400,
+       "score": 81.2,
+       "signals": {
+        "velocity": 1.0,
+        "velocity_raw": 15334.62,
+        "outlier": 0.75,
+        "outlier_raw": 211.96,
+        "engagement_rate": 1.0,
+        "engagement_rate_raw": 43.34,
+        "intent": 0.5,
+        "intent_raw": 0.45
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - onigiri",
+        "lens": "both",
+        "summary": "Shop staff builds an oversized onigiri; viewers vote on fillings in the comments",
+        "product": {
+         "worth_developing": true,
+         "idea": "Oversized build-your-own onigiri with a visible filling wall",
+         "why_people_react": "Abundance and choice; comments are people naming their combo",
+         "omi_adaptation": "Onigiri bar LTO with 6 fillings incl. 2 Australian twists (e.g. barramundi mayo), A$7–9, grab-and-go",
+         "angle": "new product",
+         "fit": 5,
+         "effort": "medium",
+         "omi_brand": "Udoné"
+        },
+        "content": {
+         "hook": "Rice slammed onto nori, 8 fillings in shot",
+         "format": "Pick-your-combo build",
+         "why_it_works": "Choice + comment bait",
+         "remake_for_omi": [
+          "Fillings in a row",
+          "Press rice",
+          "Fill 3 picks",
+          "Cut cross-section",
+          "'What's your combo?'"
+         ],
+         "caption_and_audio": "Question caption; platform-library audio",
+         "best_platforms": "TikTok, Reels, Xiaohongshu",
+         "fit": 5,
+         "trust_code": "E2",
+         "series": "You Said, We Changed",
+         "believe": "Guests help shape what OMI makes",
+         "evidence_needed": "Real comment votes and the filling we actually added"
+        },
+        "copy_risk": "Don't reuse the shop's footage or name"
+       }
+      },
+      {
+       "platform": "instagram",
+       "post_id": "w3",
+       "url": "https://www.instagram.com/explore/tags/sando/",
+       "bucket": "japanese",
+       "keyword": "sando",
+       "caption": "Tamago sando cut reveal",
+       "creator": "tokyo.bites",
+       "followers": 6100,
+       "published_at": "2026-12-20T10:09:09.905485+00:00",
+       "likes": 88000,
+       "comments": 2100,
+       "shares": 6400,
+       "saves": 15000,
+       "views": 1200000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "world",
+       "engagement": 179900,
+       "score": 55.0,
+       "signals": {
+        "velocity": 0.5,
+        "velocity_raw": 4497.5,
+        "outlier": 0.5,
+        "outlier_raw": 196.72,
+        "engagement_rate": 0.5,
+        "engagement_rate_raw": 29.49,
+        "intent": 0.75,
+        "intent_raw": 0.48
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - sando",
+        "lens": "content",
+        "summary": "Knife slices a thick tamago sando in slow motion; yolk-yellow cross-section fills the frame",
+        "product": {
+         "worth_developing": true,
+         "idea": "Thick-cut tamago / katsu sando",
+         "why_people_react": "The cross-section is the product",
+         "omi_adaptation": "Katsu and tamago sando for takeaway, sold in halves for the cut shot",
+         "angle": "presentation",
+         "fit": 4,
+         "effort": "low",
+         "omi_brand": "Bekari"
+        },
+        "content": {
+         "hook": "Knife touches bread at 0.5s",
+         "format": "ASMR cut reveal",
+         "why_it_works": "Payoff under 3 seconds; loops",
+         "remake_for_omi": [
+          "Knife ready",
+          "Slow cut with sound",
+          "Pull apart",
+          "Hold on cross-section"
+         ],
+         "caption_and_audio": "Short caption; real cut sound",
+         "best_platforms": "Reels, TikTok",
+         "fit": 5,
+         "trust_code": "P4",
+         "series": "Behind Every Bowl",
+         "believe": "OMI sandwiches are made in-house with care",
+         "evidence_needed": "How our bakery makes the bread, filmed at the bakery"
+        },
+        "copy_risk": "Format only"
+       }
+      },
+      {
+       "platform": "youtube",
+       "post_id": "w5",
+       "url": "https://www.youtube.com/results?search_query=omakase+shorts",
+       "bucket": "japanese",
+       "keyword": "omakase",
+       "caption": "I tried a $60 omakase vs a $300 omakase",
+       "creator": "foodlab.global",
+       "followers": 310000,
+       "published_at": "2026-12-17T22:09:09.905485+00:00",
+       "likes": 74000,
+       "comments": 6100,
+       "shares": 2300,
+       "saves": 0,
+       "views": 1900000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "world",
+       "engagement": 101500,
+       "score": 0.0,
+       "signals": {
+        "velocity": 0.0,
+        "velocity_raw": 1015.0,
+        "outlier": 0.0,
+        "outlier_raw": 6.13,
+        "engagement_rate": 0.0,
+        "engagement_rate_raw": 0.33,
+        "intent": 0.0,
+        "intent_raw": 0.09
+       },
+       "analysis": {
+        "bucket": "japanese",
+        "cuisine": "Japanese - omakase",
+        "lens": "content",
+        "summary": "Side-by-side comparison of a budget and a premium omakase",
+        "product": {
+         "worth_developing": false,
+         "idea": "Entry-level omakase",
+         "why_people_react": "Big channel: fame helps",
+         "omi_adaptation": "Possible lunch mini-omakase",
+         "angle": "new product",
+         "fit": 3,
+         "effort": "high",
+         "omi_brand": "OMI Wagyu"
+        },
+        "content": {
+         "hook": "Two price tags",
+         "format": "Cheap vs expensive",
+         "why_it_works": "Comparison + verdict",
+         "remake_for_omi": [
+          "Two prices",
+          "Course split screen",
+          "Verdict"
+         ],
+         "caption_and_audio": "Title with both prices",
+         "best_platforms": "YouTube Shorts, TikTok",
+         "fit": 3,
+         "trust_code": "P2",
+         "series": "Behind Every Bowl",
+         "believe": "OMI tells me honestly what I am paying for",
+         "evidence_needed": "Real cost and sourcing facts approved for use"
+        },
+        "copy_risk": "Big-creator effect; copy the comparison idea only"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Product inspiration",
+     "zh": "其他菜系 · 产品灵感",
+     "key": "product",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "w4",
+       "url": "https://www.tiktok.com/tag/dubaichocolate",
+       "bucket": "other",
+       "keyword": "dubaichocolate",
+       "caption": "Dubai chocolate bingsu?? the crunch",
+       "creator": "dessert.hunter",
+       "followers": 15000,
+       "published_at": "2026-12-20T06:09:09.905485+00:00",
+       "likes": 298000,
+       "comments": 7300,
+       "shares": 22000,
+       "saves": 41000,
+       "views": 3400000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "world",
+       "engagement": 571900,
+       "score": 73.8,
+       "signals": {
+        "velocity": 0.75,
+        "velocity_raw": 12997.73,
+        "outlier": 1.0,
+        "outlier_raw": 226.67,
+        "engagement_rate": 0.75,
+        "engagement_rate_raw": 38.13,
+        "intent": 0.25,
+        "intent_raw": 0.44
+       },
+       "analysis": {
+        "bucket": "other",
+        "cuisine": "Fusion - Dubai chocolate / Korean bingsu",
+        "lens": "both",
+        "summary": "Pistachio-kataifi 'Dubai chocolate' layered onto shaved-ice bingsu, crunch on the spoon",
+        "product": {
+         "worth_developing": true,
+         "idea": "Dubai-chocolate crunch on a cold dessert",
+         "why_people_react": "Trend-on-trend: a famous flavour on a new format",
+         "omi_adaptation": "Matcha kakigori with pistachio kataifi crunch, 4–6-week LTO",
+         "angle": "recipe twist",
+         "fit": 4,
+         "effort": "medium",
+         "omi_brand": "Gelato"
+        },
+        "content": {
+         "hook": "Spoon cracks the top",
+         "format": "Crunch reveal",
+         "why_it_works": "Sound-led + trend recognition",
+         "remake_for_omi": [
+          "Close-up",
+          "Spoon crack",
+          "Lift layers",
+          "Bite"
+         ],
+         "caption_and_audio": "Caption names both trends",
+         "best_platforms": "TikTok, Reels, Xiaohongshu",
+         "fit": 4,
+         "trust_code": "P3",
+         "series": "Product Innovation",
+         "believe": "OMI follows good ideas but makes them its own",
+         "evidence_needed": "Our tasting notes and what we changed from the trend"
+        },
+        "copy_risk": "'Dubai chocolate' is a descriptor; avoid other brands' names"
+       }
+      }
+     ]
+    },
+    {
+     "bucket": "Other cuisines",
+     "lens": "Content inspiration",
+     "zh": "其他菜系 · 内容灵感",
+     "key": "content",
+     "cards": [
+      {
+       "platform": "tiktok",
+       "post_id": "w4",
+       "url": "https://www.tiktok.com/tag/dubaichocolate",
+       "bucket": "other",
+       "keyword": "dubaichocolate",
+       "caption": "Dubai chocolate bingsu?? the crunch",
+       "creator": "dessert.hunter",
+       "followers": 15000,
+       "published_at": "2026-12-20T06:09:09.905485+00:00",
+       "likes": 298000,
+       "comments": 7300,
+       "shares": 22000,
+       "saves": 41000,
+       "views": 3400000,
+       "thumbnail": "",
+       "media_type": "video",
+       "region": "world",
+       "engagement": 571900,
+       "score": 73.8,
+       "signals": {
+        "velocity": 0.75,
+        "velocity_raw": 12997.73,
+        "outlier": 1.0,
+        "outlier_raw": 226.67,
+        "engagement_rate": 0.75,
+        "engagement_rate_raw": 38.13,
+        "intent": 0.25,
+        "intent_raw": 0.44
+       },
+       "analysis": {
+        "bucket": "other",
+        "cuisine": "Fusion - Dubai chocolate / Korean bingsu",
+        "lens": "both",
+        "summary": "Pistachio-kataifi 'Dubai chocolate' layered onto shaved-ice bingsu, crunch on the spoon",
+        "product": {
+         "worth_developing": true,
+         "idea": "Dubai-chocolate crunch on a cold dessert",
+         "why_people_react": "Trend-on-trend: a famous flavour on a new format",
+         "omi_adaptation": "Matcha kakigori with pistachio kataifi crunch, 4–6-week LTO",
+         "angle": "recipe twist",
+         "fit": 4,
+         "effort": "medium",
+         "omi_brand": "Gelato"
+        },
+        "content": {
+         "hook": "Spoon cracks the top",
+         "format": "Crunch reveal",
+         "why_it_works": "Sound-led + trend recognition",
+         "remake_for_omi": [
+          "Close-up",
+          "Spoon crack",
+          "Lift layers",
+          "Bite"
+         ],
+         "caption_and_audio": "Caption names both trends",
+         "best_platforms": "TikTok, Reels, Xiaohongshu",
+         "fit": 4,
+         "trust_code": "P3",
+         "series": "Product Innovation",
+         "believe": "OMI follows good ideas but makes them its own",
+         "evidence_needed": "Our tasting notes and what we changed from the trend"
+        },
+        "copy_risk": "'Dubai chocolate' is a descriptor; avoid other brands' names"
+       }
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

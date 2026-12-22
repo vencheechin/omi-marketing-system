@@ -1,0 +1,49 @@
+# Every Monday 08:00 Malaysia time (00:00 UTC): collect trends, watch PK targets, read OMI's Instagram and
+# Facebook posts through Meta's official API, check them against Branding Direction 2.0, rebuild the page
+# (https://vencheechin.github.io/omi-marketing-system/) and send the digest.
+# Keys go in Settings > Secrets and variables > Actions. Steps that need a missing key are skipped.
+name: OMI Marketing System weekly
+on:
+  schedule: [{cron: "0 0 * * 1"}]
+  workflow_dispatch: {}
+permissions:
+  contents: write
+jobs:
+  weekly:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    defaults: {run: {working-directory: system}}
+    env:
+      ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+      META_ACCESS_TOKEN: ${{ secrets.META_ACCESS_TOKEN }}
+      APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
+      YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
+      TIKHUB_TOKEN: ${{ secrets.TIKHUB_TOKEN }}
+      SMTP_HOST: ${{ secrets.SMTP_HOST }}
+      SMTP_PORT: ${{ secrets.SMTP_PORT }}
+      SMTP_USER: ${{ secrets.SMTP_USER }}
+      SMTP_PASSWORD: ${{ secrets.SMTP_PASSWORD }}
+      SMTP_FROM: ${{ secrets.SMTP_FROM }}
+      SLACK_WEBHOOK_URL: ${{ secrets.SLACK_WEBHOOK_URL }}
+      LARK_WEBHOOK_URL: ${{ secrets.LARK_WEBHOOK_URL }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -r requirements.txt
+      - name: Restore history (keyword momentum, featured posts, PK updates)
+        uses: actions/cache@v4
+        with: {path: system/output/history.sqlite, key: history-${{ github.run_id }}, restore-keys: history-}
+      - name: Weekly run
+        if: env.ANTHROPIC_API_KEY != ''
+        run: python run_weekly.py
+      - name: Rebuild the page
+        run: python site/build.py && cp site/index.html ../index.html
+      - name: Publish the page
+        working-directory: .
+        run: |
+          git config user.name "omi-marketing-bot"
+          git config user.email "omi-marketing-bot@users.noreply.github.com"
+          git add index.html system/output/digest-*.json
+          git diff --cached --quiet || git commit -m "Weekly update $(date -u +%F)"
+          git push

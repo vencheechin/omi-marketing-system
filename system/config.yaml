@@ -1,0 +1,327 @@
+# OMI Marketing System — configuration
+# Edit this file to change what gets scanned, how posts are ranked, and where the weekly digest goes.
+
+brand:
+  name: OMI Group
+  # From the OMI knowledge base (edition 1.0, 22 Dec 2026). Outlet facts are dated: verify before external use.
+  brief: >
+    OMI Group is an Australian multi-brand hospitality group founded in 2017, known for Japanese fusion,
+    operating in Australia (Melbourne base; flagship OMI 380) and Malaysia. Brands: OMI 380, OMI Wagyu,
+    Bekari (bakery), Gelato, Matcha Bar, Udoné, Pan Pan and minipan. Vision: Live Happier. Tagline: Creating a
+    Happier Life for Everyone We Touch. Product promise: we only sell food we would let our own kids eat.
+    2027 goals include Customer Trust & Brand Building and Product Innovation as Key Strength.
+    Content is made in-house by a small team; English and Simplified Chinese audiences both matter.
+  omi_brands: [OMI 380, OMI Wagyu, Bekari, Gelato, Matcha Bar, Udoné, Pan Pan, minipan]
+  markets: ["AU", "MY"]
+  languages: ["en", "zh", "ja", "ms"]
+
+# Two buckets the digest is split into.
+buckets:
+  japanese:
+    label: Japanese food
+    label_zh: 日本料理
+    keywords:
+      en: [sushi, ramen, onigiri, omakase, matcha, wagyu, katsu, donburi, udon, yakitori, japanesefood, mochi, tamagoyaki, karaage, japanesecheesecake, sando]
+      zh: [日料, 寿司, 拉面, 饭团, 抹茶, 和牛, 丼饭, 乌冬, 居酒屋, 日式甜品, 日本美食]
+      ja: [寿司, ラーメン, おにぎり, 抹茶, 和牛, 丼, 居酒屋, 和菓子]
+      ms: [makananjepun, sushihalal, ramenhalal]
+  other:
+    label: Other cuisines
+    label_zh: 其他菜系
+    keywords:
+      en: [koreanfood, kbbq, thaifood, mala, hotpot, dimsum, viralfood, foodtok, streetfood, dubaichocolate, croissant, bingsu, tteokbokki, nasilemak, pasta, birria]
+      zh: [韩料, 火锅, 麻辣烫, 点心, 网红美食, 探店, 甜品, 烧烤, 泰国菜]
+      ms: [makananviral, resepiviral]
+
+# Trend regions (the views in the Trends module). Each region has its own search terms:
+#   world      -> the cuisine keywords in `buckets` (global hashtags)
+#   others     -> location hashtags / keywords; the AI decides Japanese vs other cuisine per post
+# includes: a region also shows the posts of the regions listed (Australia includes Melbourne).
+regions:
+  australia:
+    label: Australia
+    label_zh: 澳大利亚
+    includes: [melbourne]
+    min_engagement: 800      # local posts are smaller than global ones
+    platforms: [tiktok, instagram, facebook, youtube, xiaohongshu]
+    location_tags:
+      en: [sydneyfood, sydneyeats, brisbanefood, perthfood, adelaidefood, goldcoastfood, ausfood, australianfoodie, foodtokaustralia]
+      zh: [悉尼美食, 布里斯班美食, 澳洲美食, 澳洲探店]
+  melbourne:
+    label: Melbourne
+    label_zh: 墨尔本
+    min_engagement: 400
+    platforms: [tiktok, instagram, facebook, youtube, xiaohongshu]
+    location_tags:
+      en: [melbournefood, melbourneeats, melbournefoodie, melbournecafe, melbournecbd, melbournedessert]
+      zh: [墨尔本美食, 墨尔本探店, 墨尔本日料]
+  japan:
+    label: Japan
+    label_zh: 日本
+    platforms: [tiktok, instagram, youtube]
+    use_bucket_languages: [ja]          # Japanese-language cuisine keywords from `buckets`
+    location_tags:
+      ja: [東京グルメ, 大阪グルメ, 京都グルメ, 新メニュー, 期間限定, 新商品]
+  world:
+    label: Whole world
+    label_zh: 全球
+    platforms: [tiktok, instagram, facebook, youtube, xiaohongshu, douyin, weibo]
+    use_bucket_languages: [en, zh, ms]
+
+# Where to look. Turn a source on once its key is in the environment (see README).
+sources:
+  tiktok:      {enabled: true,  provider: apify, actor: "clockworks~tiktok-scraper", per_keyword: 30}
+  instagram:   {enabled: true,  provider: apify, actor: "apify~instagram-hashtag-scraper", per_keyword: 30}
+  facebook:    {enabled: true,  provider: apify, actor: "apify~facebook-posts-scraper", per_page: 20,
+                # Facebook has no public hashtag search: watch pages instead (competitors, food media, KOLs).
+                pages: []}   # EDIT ME: e.g. "https://www.facebook.com/<competitor-or-food-media-page>"
+  youtube:     {enabled: true,  provider: youtube_data_api, per_keyword: 25}   # Shorts
+  xiaohongshu: {enabled: true,  provider: tikhub, endpoint: "/api/v1/xiaohongshu/web/search_notes", per_keyword: 20}
+  douyin:      {enabled: true,  provider: tikhub, endpoint: "/api/v1/douyin/web/fetch_video_search_result", per_keyword: 20}
+  weibo:       {enabled: false, provider: tikhub, endpoint: "/api/v1/weibo/web/fetch_search", per_keyword: 20}
+
+scoring:
+  lookback_days: 10          # only posts published in this window
+  min_engagement: 2000       # ignore small posts entirely
+  # How much each signal counts (they are percentile ranks within each platform, so TikTok doesn't drown out Xiaohongshu)
+  weights:
+    velocity: 0.30           # engagement per hour since posting — is it blowing up right now?
+    outlier: 0.35            # views vs the creator's followers — did the IDEA travel beyond the creator's fanbase? (= copyable)
+    engagement_rate: 0.15
+    intent: 0.20             # saves + shares share of engagement — people want to try / send it
+  # Engagement = likes + 3*comments + 4*shares + 4*saves
+  per_region_to_analyse: 30  # top N per region sent to the AI analyst
+  per_lens_in_digest: 6      # cards per section on the page
+  per_lens_in_email: 3       # cards per section in the email
+
+# PK targets (benchmark brands) per OMI sub-brand.
+# status: proposed  -> listed only.   status: selected -> tracked every week in "PK watch".
+# Add a sub-brand by copying a block. The monthly scout proposes new candidates in the email.
+subbrands:
+  matcha:
+    label: Matcha Bar
+    label_zh: 抹茶
+    pk_targets:
+    - name: nana's green tea / THIS IS MATCHA
+      country: Tokyo; Melbourne and Sydney stores
+      region: Japan
+      website: https://nanasgreentea.com
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Blank Street
+      country: New York and London
+      region: World
+      website: https://blankstreet.com
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: JENKI
+      country: London
+      region: World
+      website: https://jenki.co.uk
+      instagram: '@jenkimatcha'
+      status: proposed
+      recommended: true
+    - name: MATCHAMON
+      country: Kyoto
+      region: Japan
+      website: https://matchamon.jp
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Gion Tsujiri
+      country: Kyoto; Melbourne and 8+ markets
+      region: Japan
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: HEYTEA Matcha Lab
+      country: Shenzhen; Matcha Lab New York; 15 stores in Australia
+      region: World
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Matcha Cafe Maiko
+      country: Honolulu origin; US, Canada, Macau
+      region: World
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Matcha Kobo
+      country: Melbourne CBD
+      region: Australia
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Maison Koko
+      country: Brisbane
+      region: Australia
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+  udon:
+    label: Udoné
+    label_zh: 乌冬
+    pk_targets:
+    - name: Marugame Seimen / Marugame Udon
+      country: Kobe (Toridoll Holdings)
+      region: Japan
+      website: https://www.marugameudon.com
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Udon Shin
+      country: Tokyo Yoyogi; Singapore (Nov 2025); Mesa, Arizona (May 2026)
+      region: World
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Yamamoto Udon
+      country: Melbourne CBD (Bourke St) + izakaya at QV
+      region: Australia
+      website: https://yamamotoudon.com.au
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Tsurutontan
+      country: Osaka origin; Tokyo; New York; Honolulu
+      region: Japan
+      website: https://www.tsurutontan.co.jp
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Hanamaru Udon
+      country: Takamatsu, Kagawa (Yoshinoya Holdings)
+      region: Japan
+      website: https://www.hanamaruudon.com
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Sukesan Udon
+      country: Kitakyushu (Skylark Group)
+      region: Japan
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Yamashita Honki Udon
+      country: Tokyo / Kanto
+      region: Japan
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Mappen
+      country: Sydney (George St; Bondi Junction)
+      region: Australia
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Koya
+      country: London
+      region: World
+      website: https://koya.co.uk
+      instagram: unverified
+      status: proposed
+      recommended: false
+  ramen:
+    label: Ramen (working concept)
+    label_zh: 拉面
+    pk_targets:
+    - name: Ippudo
+      country: Fukuoka (Chikaranomoto HD)
+      region: Japan
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Kyuramen
+      country: New York
+      region: World
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Mensho Tokyo / MENSHO X
+      country: Tokyo; Sydney, Hawaii, Singapore
+      region: Japan
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: true
+    - name: Ichiran
+      country: Fukuoka
+      region: Japan
+      website: https://en.ichiran.com
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Ramen Nagi
+      country: Tokyo; strongest in the Philippines
+      region: Japan
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Hakata Gensuke
+      country: Melbourne (since 2014)
+      region: Australia
+      website: https://gensuke.com.au
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Ginza Kagari
+      country: Melbourne (Feb 2026); Adelaide announced
+      region: Australia
+      website: ''
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: KINTON RAMEN
+      country: Toronto
+      region: World
+      website: https://kintonramen.com
+      instagram: unverified
+      status: proposed
+      recommended: false
+    - name: Bone Daddies
+      country: London
+      region: World
+      website: https://bonedaddies.com
+      instagram: unverified
+      status: proposed
+      recommended: false
+
+analyst:
+  model: claude-opus-5-5
+  effort: medium
+
+delivery:
+  email:  {enabled: true,  to: ["marketing@omi.example"], subject_prefix: "OMI Marketing System"}
+  slack:  {enabled: false}   # needs SLACK_WEBHOOK_URL
+  lark:   {enabled: false}   # needs LARK_WEBHOOK_URL (Lark / Feishu group bot)
+
+# HQ's PK picks. Fill from the app: PK targets > Select PK targets > "Copy selections".
+# Each brand is watched weekly; its updates show under every scope it was picked for.
+outlet_cities: [Sydney, Melbourne]
+pk_selections:
+  - {subbrand: udon, scope: "Melbourne", brand: "Yamamoto Udon", website: "https://yamamotoudon.com.au", instagram: "yamamoto_udon_izakaya"}
+  - {subbrand: udon, scope: "Melbourne", brand: "Udon Yasan", website: "", instagram: ""}
+  - {subbrand: udon, scope: "Melbourne", brand: "KURU", website: "", instagram: ""}
+
+# Official Meta Graph API (Instagram + Facebook business accounts). Free. Token: GitHub secret META_ACCESS_TOKEN.
+# Run `python -m radar.meta discover` with the token set to list the ids for accounts below.
+meta:
+  enabled: true
+  api_version: v24.0
+  lookback_days: 35            # covers this month and the end of last month for the Monthly plan
+  public_metrics: false        # false: the public page shows likes and comments only, not reach, saves or views
+  accounts: []                 # e.g. - {brand: "OMI 380", ig_user_id: "1784...", fb_page_id: "1023..."}
