@@ -33,7 +33,10 @@ jobs:
       - run: pip install -r requirements.txt
       - name: Restore history (keyword momentum, featured posts, PK updates)
         uses: actions/cache@v4
-        with: {path: system/output/history.sqlite, key: history-${{ github.run_id }}, restore-keys: history-}
+        with:
+          path: system/output/history.sqlite
+          key: history-${{ github.run_id }}
+          restore-keys: history-
       - name: Weekly run
         if: env.ANTHROPIC_API_KEY != ''
         run: python run_weekly.py
